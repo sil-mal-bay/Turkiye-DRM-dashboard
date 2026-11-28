@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-27T14:11:24.844914+00:00",
-  "count": 14,
+  "last_updated": "2026-11-28T13:29:07.457569+00:00",
+  "count": 17,
   "largest": {
     "source": "USGS",
     "magnitude": 4.7,
@@ -31,16 +31,6 @@
       "longitude": 44.7563,
       "depth_km": 10,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucp5"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 4.5,
-      "place": "BAGDAMLARI-MILAS (MUGLA) İlksel",
-      "time": "2026-11-24T18:39:42+00:00",
-      "latitude": 37.1317,
-      "longitude": 27.885,
-      "depth_km": 6.5,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
       "source": "USGS",
@@ -95,16 +85,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucp5"
     },
     {
-      "source": "Kandilli",
-      "magnitude": 4.5,
-      "place": "BAGDAMLARI-MILAS (MUGLA) İlksel",
-      "time": "2026-11-24T18:39:42+00:00",
-      "latitude": 37.1317,
-      "longitude": 27.885,
-      "depth_km": 6.5,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
       "source": "USGS",
       "magnitude": 4.2,
       "place": "33 km WSW of Pánormos, Greece",
@@ -146,6 +126,36 @@
     },
     {
       "source": "Kandilli",
+      "magnitude": 3.4,
+      "place": "BAYIRKOY-MILAS (MUGLA) İlksel",
+      "time": "2026-11-28T07:16:01+00:00",
+      "latitude": 37.1103,
+      "longitude": 27.8803,
+      "depth_km": 11.3,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.3,
+      "place": "BAGDAMLARI-MILAS (MUGLA) İlksel",
+      "time": "2026-11-28T00:36:29+00:00",
+      "latitude": 37.1252,
+      "longitude": 27.8733,
+      "depth_km": 9.4,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.2,
+      "place": "BEKCITEPE-SIVRICE (ELAZIG) İlksel",
+      "time": "2026-11-28T03:30:08+00:00",
+      "latitude": 38.4942,
+      "longitude": 39.2878,
+      "depth_km": 4.9,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
       "magnitude": 3.2,
       "place": "BAYRAKLI-SINDIRGI (BALIKESIR) İlksel",
       "time": "2026-11-27T08:56:46+00:00",
@@ -166,12 +176,12 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.2,
-      "place": "AKDENIZ İlksel",
-      "time": "2026-11-25T01:04:11+00:00",
-      "latitude": 36.1307,
-      "longitude": 28.4852,
-      "depth_km": 28.5,
+      "magnitude": 3.1,
+      "place": "BAGDAMLARI-MILAS (MUGLA) İlksel",
+      "time": "2026-11-27T22:23:42+00:00",
+      "latitude": 37.128,
+      "longitude": 27.8643,
+      "depth_km": 11.3,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -202,6 +212,16 @@
       "latitude": 40.8687,
       "longitude": 30.6467,
       "depth_km": 16.6,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.0,
+      "place": "BEKCITEPE-SIVRICE (ELAZIG) İlksel",
+      "time": "2026-11-28T00:43:13+00:00",
+      "latitude": 38.4947,
+      "longitude": 39.2798,
+      "depth_km": 4.4,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
