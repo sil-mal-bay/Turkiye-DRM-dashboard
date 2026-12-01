@@ -1,27 +1,17 @@
 {
-  "last_updated": "2026-11-30T16:00:55.419525+00:00",
+  "last_updated": "2026-12-01T22:59:51.180904+00:00",
   "count": 16,
   "largest": {
     "source": "USGS",
-    "magnitude": 4.7,
-    "place": "18 km ESE of Güvercinlik, Turkey",
-    "time": "2026-11-24T15:39:43.392000+00:00",
-    "latitude": 37.0918,
-    "longitude": 27.779,
-    "depth_km": 10,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7z"
+    "magnitude": 4.1,
+    "place": "64 km SSE of Kaş, Turkey",
+    "time": "2026-11-26T23:31:07.918000+00:00",
+    "latitude": 35.6479,
+    "longitude": 29.8422,
+    "depth_km": 31.156,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udt4"
   },
   "significant_events": [
-    {
-      "source": "USGS",
-      "magnitude": 4.7,
-      "place": "18 km ESE of Güvercinlik, Turkey",
-      "time": "2026-11-24T15:39:43.392000+00:00",
-      "latitude": 37.0918,
-      "longitude": 27.779,
-      "depth_km": 10,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7z"
-    },
     {
       "source": "USGS",
       "magnitude": 4.1,
@@ -44,16 +34,6 @@
     }
   ],
   "events": [
-    {
-      "source": "USGS",
-      "magnitude": 4.7,
-      "place": "18 km ESE of Güvercinlik, Turkey",
-      "time": "2026-11-24T15:39:43.392000+00:00",
-      "latitude": 37.0918,
-      "longitude": 27.779,
-      "depth_km": 10,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7z"
-    },
     {
       "source": "USGS",
       "magnitude": 4.1,
@@ -92,6 +72,16 @@
       "latitude": 35.5098,
       "longitude": 29.757,
       "depth_km": 8.0,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.5,
+      "place": "BEKIRLI-BIGA (CANAKKALE) İlksel",
+      "time": "2026-11-30T20:53:07+00:00",
+      "latitude": 40.3823,
+      "longitude": 27.033,
+      "depth_km": 16.7,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -156,12 +146,12 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.1,
-      "place": "AKDENIZ İlksel",
-      "time": "2026-11-26T23:35:16+00:00",
-      "latitude": 35.5267,
-      "longitude": 29.7397,
-      "depth_km": 9.5,
+      "magnitude": 3.0,
+      "place": "EGE DENIZI İlksel",
+      "time": "2026-12-01T03:27:07+00:00",
+      "latitude": 39.0828,
+      "longitude": 25.4127,
+      "depth_km": 5.1,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
