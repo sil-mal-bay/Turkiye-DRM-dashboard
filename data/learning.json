@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T23:00:24.929680+00:00",
+  "last_updated": "2026-12-03T04:11:18.256808+00:00",
   "count": 59,
   "items": [
     {
@@ -109,15 +109,15 @@
     },
     {
       "source": "World Bank",
-      "title": "Jamaica - Disaster Vulnerability Reduction Project : Resettlement Plan (Vol. 1 of 3) : Abbreviated Resettlement Action Plan for Church Pen One",
-      "link": "http://documents.worldbank.org/curated/en/195901572848571054",
+      "title": "Vietnam - Natural Disaster Risk Management Project",
+      "link": "http://documents.worldbank.org/curated/en/339511468317342538",
       "type": "report",
       "description": ""
     },
     {
       "source": "World Bank",
-      "title": "Vietnam - Natural Disaster Risk Management Project",
-      "link": "http://documents.worldbank.org/curated/en/339511468317342538",
+      "title": "Jamaica - Disaster Vulnerability Reduction Project : Resettlement Plan (Vol. 1 of 3) : Abbreviated Resettlement Action Plan for Church Pen One",
+      "link": "http://documents.worldbank.org/curated/en/195901572848571054",
       "type": "report",
       "description": ""
     },
@@ -291,6 +291,13 @@
     },
     {
       "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for First Responders: Easy to Read",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders-easytoread",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
       "title": "Advisory Report: Guidelines for Persons with Disabilities",
       "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
       "type": "report",
@@ -326,13 +333,6 @@
     },
     {
       "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for First Responders: Easy to Read",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders-easytoread",
-      "type": "report",
-      "description": ""
-    },
-    {
-      "source": "GFDRR",
       "title": "Recommendations for Preparedness Education in Early Childhood and Primary Schooling in the European Union: Annex B: Country Case Studies",
       "link": "https://www.gfdrr.org/en/publication/eu-preparedness-education-annex",
       "type": "report",
@@ -340,8 +340,8 @@
     },
     {
       "source": "GFDRR",
-      "title": "Toward a Modern Risk and Resilience Data System in Sweden: Diagnostic and Recommendations",
-      "link": "https://www.gfdrr.org/en/publication/toward-modern-risk-and-resilience-data-system-sweden-diagnostic-and-recommendations",
+      "title": "Disaster Damage and Loss Data Systems: Review of International Practice",
+      "link": "https://www.gfdrr.org/en/publication/disaster-damage-and-loss-data-systems-review-international-practice",
       "type": "report",
       "description": ""
     },
