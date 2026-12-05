@@ -1,19 +1,7 @@
 {
-  "last_updated": "2026-12-04T05:31:23.686164+00:00",
-  "count": 4,
+  "last_updated": "2026-12-05T13:39:55.603975+00:00",
+  "count": 3,
   "alerts": [
-    {
-      "type": "earthquake",
-      "severity": "high",
-      "title": "M5.4 earthquake — 21 km ESE of Tosya, Turkey",
-      "magnitude": 5.4,
-      "time": "2026-12-03T12:01:41.826000+00:00",
-      "location": "21 km ESE of Tosya, Turkey",
-      "latitude": 40.9149,
-      "longitude": 34.2592,
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap"
-    },
     {
       "type": "earthquake",
       "severity": "high",
