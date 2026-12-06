@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T13:39:07.641221+00:00",
-  "count": 21,
+  "last_updated": "2026-12-06T13:51:48.213344+00:00",
+  "count": 18,
   "largest": {
     "source": "Kandilli",
     "magnitude": 5.6,
@@ -166,16 +166,6 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.5,
-      "place": "BEKIRLI-BIGA (CANAKKALE) İlksel",
-      "time": "2026-11-30T20:53:07+00:00",
-      "latitude": 40.3823,
-      "longitude": 27.033,
-      "depth_km": 16.7,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
       "magnitude": 3.4,
       "place": "BAGISLAR-(BOLU) İlksel",
       "time": "2026-12-05T08:04:34+00:00",
@@ -216,16 +206,6 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.2,
-      "place": "IKIZLI-SUNGURLU (CORUM) İlksel",
-      "time": "2026-11-30T15:44:40+00:00",
-      "latitude": 40.315,
-      "longitude": 34.3592,
-      "depth_km": 3.0,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
       "magnitude": 3.0,
       "place": "ALIBEYCAGILI-KIRIKHAN (HATAY) İlksel",
       "time": "2026-12-02T20:59:09+00:00",
@@ -252,16 +232,6 @@
       "latitude": 37.8373,
       "longitude": 37.8373,
       "depth_km": 1.6,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.0,
-      "place": "EGE DENIZI İlksel",
-      "time": "2026-12-01T03:27:07+00:00",
-      "latitude": 39.0828,
-      "longitude": 25.4127,
-      "depth_km": 5.1,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     }
   ]

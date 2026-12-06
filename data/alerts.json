@@ -1,42 +1,5 @@
 {
-  "last_updated": "2026-12-05T13:39:55.603975+00:00",
-  "count": 3,
-  "alerts": [
-    {
-      "type": "earthquake",
-      "severity": "high",
-      "title": "M5.6 earthquake — YANOGLAN-ISKILIP (CORUM) İlksel",
-      "magnitude": 5.6,
-      "time": "2026-12-03T15:01:39+00:00",
-      "location": "YANOGLAN-ISKILIP (CORUM) İlksel",
-      "latitude": 40.8275,
-      "longitude": 34.3852,
-      "source": "Kandilli",
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.0 earthquake — BULGARİSTAN İlksel",
-      "magnitude": 4.0,
-      "time": "2026-12-03T13:43:39+00:00",
-      "location": "BULGARİSTAN İlksel",
-      "latitude": 41.6583,
-      "longitude": 24.7755,
-      "source": "Kandilli",
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.1 earthquake — 20 km NNW of Kumköy, Turkey",
-      "magnitude": 4.1,
-      "time": "2026-12-04T00:57:12.188000+00:00",
-      "location": "20 km NNW of Kumköy, Turkey",
-      "latitude": 37.0577,
-      "longitude": 30.8866,
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufi6"
-    }
-  ]
+  "last_updated": "2026-12-06T13:53:10.801322+00:00",
+  "count": 0,
+  "alerts": []
 }
