@@ -1,19 +1,32 @@
 {
-  "last_updated": "2026-12-06T13:51:55.013211+00:00",
+  "last_updated": "2026-12-07T16:01:38.489704+00:00",
   "count": 11,
   "articles": [
     {
-      "source": "dailysabah",
-      "title": "Nepal flood survivors struggle to rebuild 100 days after disaster",
+      "source": "undrr",
+      "title": "UNDRR and ADB support Kyrgyz Republic in resilience planning, inclusive early warning systems, and project pipeline development",
       "original_title": null,
-      "description": "One hundred days after devastating floods killed thousands of people in Nepal, survivors were still struggling to rebuild their homes and livelihoods, with many voicing frustration...",
-      "published": "2026-12-05T12:53:00+00:00",
-      "link": "https://www.dailysabah.com/world/asia-pacific/nepal-flood-survivors-struggle-to-rebuild-100-days-after-disaster",
-      "score": 76.75,
+      "description": "UNDRR and ADB trained Kyrgyz officials on early warning, disability-inclusive resilience, and project design. Using UNDRR scorecards and learning from Korean and Indian case studies, participants produced action plans for ADB-supported projects.",
+      "published": "2026-12-07T03:35:13+00:00",
+      "link": "https://www.undrr.org/news/undrr-and-adb-support-kyrgyz-republic-resilience-planning-inclusive-early-warning-systems-and",
+      "score": 90.0,
       "world_bank_related": false,
       "turkey_related": false,
-      "credibility_score": 80,
-      "recency_score": 75
+      "credibility_score": 90,
+      "recency_score": 90
+    },
+    {
+      "source": "reliefweb",
+      "title": "Ukraine - Key Message Update: Continued attacks and market disruptions sustain Crisis outcomes ahead of winter, November 2026 - May 2027",
+      "original_title": null,
+      "description": "<div class=\"tag country\">Country: Ukraine</div>\n                                      <div class=\"tag source\">Source: Famine Early Warning System Network</div>\n                                                                              <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/81/6b/816b56ac-5d09-4d23-ab74-7d5145106aa0.png\" /></p>\n                        <p>Please refer to the attached file.</p>\n                        <p><strong>Key Messages</strong></p>\n<ul><li><strong>Crisis (IPC Phase 3) outcomes are expected to persist through May in isolated frontline and Russian-occupied areas, where conflict has severely disrupted access to markets, income, and agricultural livelihoods.</strong> In other government-controlled frontline and near-frontline areas, Stressed! (IPC Phase 2!) and Stressed (IPC Phase 2) outcomes will likely persist and expand, with <strong>some areas likely to deteriorate from Stressed! (IPC Phase 2!) to Crisis (IPC Phase 3) from February to May.</strong> As the January-March winter season approaches, rising heating, electricity, and food expenditures will likely further constrain household budgets. Poor households are expected to engage in negative coping strategies, such as reducing spending on essential non-food needs, selling livestock and productive assets, and taking on debt. Populations of highest concern include poor households closest to the front line, the elderly, persons with disabilities, women-headed households, and internally displaced persons due to limited income-earning opportunities and greater reliance on pensions, social support, and humanitarian assistance.</li>\n<li><strong>Continued Russian attacks on critical infrastructure and escalating frontline insecurity are disrupting livelihoods, employment, and household income ahead of the win</strong>ter seaso<strong>n.</strong> Rising attacks on energy infrastructure, warehouses, transportation assets, and agricultural facilities are increasing operational costs and disrupting commercial activity countrywide. On November 3, Russia launched its largest coordinated attack on Ukraine’s energy infrastructure in 2026, resulting in widespread power outages across 10 oblasts, including Kyiv. Damage to electricity and heating infrastructure is particularly concerning ahead of winter, when households increase energy use despite seasonal income declines. Impacts on private-sector operations, particularly in frontline and central oblasts, also limit income-earning opportunities and small business activity. Displacement continues from conflict-affected communities, particularly Kharkiv, while movement restrictions and insecurity constrain access to markets, services, and humanitarian assistance in areas within 20 kilometers of the front line and Russian-occupied areas.</li>\n<li>Continued export disruptions and high logistics costs are constraining agricultural incomes and<br />\nproducer liquidity despite generally favorable agricultural production prospects. Disrupted Black Sea port<br />\noperations are limiting export capacity as alternative routes through the Danube ports and western borders are approaching operational limits. The National Bank of Ukraine estimates the ongoing maritime blockade will lead to a 4.6 billion USD loss in agricultural export revenues by the end of 2026. As of late November, Ukraine had exported approximately 7.6 million tons of grain during the 2026/2027 marketing year, down from 11.5 million tons over the same period last year. Consequently, farmers are under pressure to sell accumulated grain, sometimes below production costs. Approximately 2 million hectares of maize remained unharvested as of mid-November as farmers reduced costs amid financial pressures. Lower farm gate prices and reduced profitability are expected to constrain agricultural investment, seasonal labor demand, and income-earning opportunities in rural areas, with some estimates suggesting that area planted during spring sowing will decrease by more than 40 percent.</li>\n<li>Russian attacks on agricultural processing facilities intensified in November. Attacks on major sunflower oil facilities in Zaporizhzhya, Mykolayiv, Dnipropetrovsk, Kirovohrad, and Chernihiv have disrupted operations among some of Ukraine's largest cooking oil processors. Security risks, rising operating costs, and export uncertainty have prompted temporary shutdowns among major producers, reducing domestic processing capacity and limiting demand for farmers’ oilseed production. As a result, sunflower seed prices declined by approximately 11 percent month-on-month in November, reducing producer profitability amid elevated transport costs and export constraints. Prolonged shutdowns and reduced operations among export-oriented businesses are also expected to drive substantial job losses in urban areas where these companies are major employers.</li>\n<li>Elevated fuel, electricity, and transportation costs are contributing to rising food prices and reducing household purchasing power. Annual consumer inflation accelerated to 11 percent in November, up from 10 percent in October, and higher fuel and logistics costs are sustaining upward pressure on food prices. Continued reliance on generators amid electricity disruptions is increasing production and operating costs for agricultural enterprises, food processors, and retailers. In livestock production, generator use increases production costs by 15–25 percent, contributing to higher prices for animal products. In urban areas, small retail businesses, including food shops, bakeries, and other local services, face particularly high operating costs and reduced consumer demand as households prioritize essential non-food expenditures.</li>\n<li>Humanitarian food assistance remains critical to mitigating food consumption gaps in some frontline areas, though escalating security risks and operational constraints are complicating delivery. In October, Food Security and Livelihoods Cluster partners reached approximately 923,170 people with general food assistance, distributed 203,151 hot meals and 19,203 ready-to-eat kits, and provided 126,374 cash transfers. However, attacks on humanitarian personnel, warehouses, and distribution locations are increasing operational risks in frontline areas, while infrastructure damage beyond the front line is increasingly disrupting humanitarian operations. Insecurity, attacks on infrastructure, movement restrictions, and winter-related access constraints are expected to substantially disrupt humanitarian assistance delivery from February to May.</li>\n</ul>",
+      "published": "2026-12-07T11:34:31+00:00",
+      "link": "https://reliefweb.int/report/ukraine/ukraine-key-message-update-continued-attacks-and-market-disruptions-sustain-crisis-outcomes-ahead-winter-november-2026-may-2027",
+      "score": 87.75,
+      "world_bank_related": false,
+      "turkey_related": false,
+      "credibility_score": 65,
+      "recency_score": 100
     },
     {
       "source": "undrr",
@@ -35,11 +48,11 @@
       "description": "This month's issue highlights World Tsunami Awareness Day and preparedness efforts, key outcomes from COP31, UNDRR's new partnership with Scotland on climate-related losses and damages, preparations for the Bonn Technical Forum 2026, and more inside.",
       "published": "2026-12-03T09:12:42+00:00",
       "link": "https://www.undrr.org/news/undrr-november-2026-newsletter",
-      "score": 54.25,
+      "score": 41.25,
       "world_bank_related": false,
       "turkey_related": false,
       "credibility_score": 90,
-      "recency_score": 35
+      "recency_score": 15
     },
     {
       "source": "undrr",
@@ -48,11 +61,11 @@
       "description": "National consultations in Syria focused on the proposed establishment of an Anticipatory Action Hub, its institutional arrangements, and its integration within the National Platform for Disaster Risk Reduction currently under development.",
       "published": "2026-12-02T11:47:19+00:00",
       "link": "https://www.undrr.org/news/syria-advances-efforts-establish-national-coordination-mechanism-anticipatory-action",
-      "score": 41.25,
+      "score": 31.5,
       "world_bank_related": false,
       "turkey_related": false,
       "credibility_score": 90,
-      "recency_score": 15
+      "recency_score": 0
     },
     {
       "source": "undrr",
@@ -126,19 +139,6 @@
       "description": "The consultation would unite government institutions, DRR and climate focal points, sectoral ministries and key stakeholders to build a shared understanding of priorities and intended outcomes in existing national resilience frameworks.",
       "published": "2026-11-23T16:35:46+00:00",
       "link": "https://www.undrr.org/event/national-stakeholder-validation-workshop-coherence-and-joint-implementation-disaster-risk",
-      "score": 31.5,
-      "world_bank_related": false,
-      "turkey_related": false,
-      "credibility_score": 90,
-      "recency_score": 0
-    },
-    {
-      "source": "undrr",
-      "title": "Strengthening disaster preparedness and inclusive crisis response across North Africa through regional cooperation and risk knowledge",
-      "original_title": null,
-      "description": "UNDRR contributed expertise on disaster data and tsunami preparedness at a regional workshop in Cairo, bringing together five North African countries to strengthen inclusive crisis response and regional coordination.",
-      "published": "2026-11-23T08:24:35+00:00",
-      "link": "https://www.undrr.org/news/strengthening-disaster-preparedness-and-inclusive-crisis-response-across-north-africa-through",
       "score": 31.5,
       "world_bank_related": false,
       "turkey_related": false,

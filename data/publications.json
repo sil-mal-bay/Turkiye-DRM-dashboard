@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T13:53:10.800717+00:00",
-  "count": 10,
+  "last_updated": "2026-12-07T16:02:18.698550+00:00",
+  "count": 19,
   "publications": [
     {
       "source": "UNDRR",
@@ -80,6 +80,78 @@
       "description": "This publication details notable highlights from the Resilience Initiative Africa Project, which was implemented by UNDRR's Regional Office for Africa between August 2023–March 2026.",
       "date": "2026-09-18T00:00:00+00:00",
       "link": "https://www.undrr.org/publication/documents-and-publications/cities-frontline-highlights-resilience-initiative-africa",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Checklist for your emergency backpack",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/checklist-your-emergency-backpack",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Personal emergency card",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-card",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Personal emergency plan",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-plan",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Communication cards",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/communication-cards",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for First Responders: Easy to Read",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders-easytoread",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for Persons with Disabilities",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Toolkit for persons with disabilities",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/toolkit-persons-disabilities",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for First Responders",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders",
       "type": "report"
     }
   ]

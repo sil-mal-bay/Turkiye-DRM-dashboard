@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T13:51:48.213344+00:00",
-  "count": 18,
+  "last_updated": "2026-12-07T16:01:24.491256+00:00",
+  "count": 26,
   "largest": {
     "source": "Kandilli",
     "magnitude": 5.6,
@@ -31,6 +31,26 @@
       "longitude": 34.2592,
       "depth_km": 10,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap"
+    },
+    {
+      "source": "USGS",
+      "magnitude": 4.4,
+      "place": "21 km WNW of Khowy, Iran",
+      "time": "2026-12-07T14:24:36.679000+00:00",
+      "latitude": 38.5892,
+      "longitude": 44.7077,
+      "depth_km": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 4.2,
+      "place": "TURKIYE-IRAN SINIR BOLGESI İlksel",
+      "time": "2026-12-07T17:24:37+00:00",
+      "latitude": 38.6853,
+      "longitude": 44.498,
+      "depth_km": 5.0,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
       "source": "USGS",
@@ -73,6 +93,26 @@
       "longitude": 34.2592,
       "depth_km": 10,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap"
+    },
+    {
+      "source": "USGS",
+      "magnitude": 4.4,
+      "place": "21 km WNW of Khowy, Iran",
+      "time": "2026-12-07T14:24:36.679000+00:00",
+      "latitude": 38.5892,
+      "longitude": 44.7077,
+      "depth_km": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 4.2,
+      "place": "TURKIYE-IRAN SINIR BOLGESI İlksel",
+      "time": "2026-12-07T17:24:37+00:00",
+      "latitude": 38.6853,
+      "longitude": 44.498,
+      "depth_km": 5.0,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
       "source": "USGS",
@@ -187,6 +227,16 @@
     {
       "source": "Kandilli",
       "magnitude": 3.3,
+      "place": "KOSELER-OVACIK (TUNCELI) İlksel",
+      "time": "2026-12-06T21:02:08+00:00",
+      "latitude": 39.4007,
+      "longitude": 39.1335,
+      "depth_km": 5.0,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.3,
       "place": "KURUSARAY-ISKILIP (CORUM) İlksel",
       "time": "2026-12-03T16:17:51+00:00",
       "latitude": 40.8458,
@@ -197,11 +247,61 @@
     {
       "source": "Kandilli",
       "magnitude": 3.2,
+      "place": "KOSELER-OVACIK (TUNCELI) İlksel",
+      "time": "2026-12-06T17:29:14+00:00",
+      "latitude": 39.4115,
+      "longitude": 39.1218,
+      "depth_km": 1.8,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.2,
       "place": "AKDENIZ İlksel",
       "time": "2026-12-03T02:40:33+00:00",
       "latitude": 34.7492,
       "longitude": 33.9602,
       "depth_km": 56.8,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.1,
+      "place": "GORGU-YESILYURT (MALATYA) İlksel",
+      "time": "2026-12-07T13:10:52+00:00",
+      "latitude": 38.2708,
+      "longitude": 38.1215,
+      "depth_km": 10.2,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.1,
+      "place": "KAS ACIKLARI-ANTALYA (AKDENIZ) İlksel",
+      "time": "2026-12-06T20:47:57+00:00",
+      "latitude": 36.027,
+      "longitude": 29.6495,
+      "depth_km": 29.6,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.0,
+      "place": "DENIZKOY-DIKILI (IZMIR) İlksel",
+      "time": "2026-12-07T15:08:54+00:00",
+      "latitude": 38.942,
+      "longitude": 26.7488,
+      "depth_km": 12.3,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.0,
+      "place": "KOSELER-OVACIK (TUNCELI) İlksel",
+      "time": "2026-12-07T00:02:24+00:00",
+      "latitude": 39.4062,
+      "longitude": 39.1175,
+      "depth_km": 5.0,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
