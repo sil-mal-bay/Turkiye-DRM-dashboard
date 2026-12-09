@@ -1,27 +1,17 @@
 {
-  "last_updated": "2026-12-08T15:48:55.834790+00:00",
-  "count": 25,
+  "last_updated": "2026-12-09T18:17:50.925085+00:00",
+  "count": 24,
   "largest": {
-    "source": "Kandilli",
-    "magnitude": 5.6,
-    "place": "YANOGLAN-ISKILIP (CORUM) İlksel",
-    "time": "2026-12-03T15:01:39+00:00",
-    "latitude": 40.8275,
-    "longitude": 34.3852,
-    "depth_km": 6.7,
-    "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    "source": "USGS",
+    "magnitude": 5.4,
+    "place": "21 km ESE of Tosya, Turkey",
+    "time": "2026-12-03T12:01:41.826000+00:00",
+    "latitude": 40.9149,
+    "longitude": 34.2592,
+    "depth_km": 10,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap"
   },
   "significant_events": [
-    {
-      "source": "Kandilli",
-      "magnitude": 5.6,
-      "place": "YANOGLAN-ISKILIP (CORUM) İlksel",
-      "time": "2026-12-03T15:01:39+00:00",
-      "latitude": 40.8275,
-      "longitude": 34.3852,
-      "depth_km": 6.7,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
     {
       "source": "USGS",
       "magnitude": 5.4,
@@ -61,30 +51,10 @@
       "longitude": 30.8866,
       "depth_km": 137.205,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufi6"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 4.0,
-      "place": "BULGARİSTAN İlksel",
-      "time": "2026-12-03T13:43:39+00:00",
-      "latitude": 41.6583,
-      "longitude": 24.7755,
-      "depth_km": 5.0,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     }
   ],
   "events": [
     {
-      "source": "Kandilli",
-      "magnitude": 5.6,
-      "place": "YANOGLAN-ISKILIP (CORUM) İlksel",
-      "time": "2026-12-03T15:01:39+00:00",
-      "latitude": 40.8275,
-      "longitude": 34.3852,
-      "depth_km": 6.7,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
       "source": "USGS",
       "magnitude": 5.4,
       "place": "21 km ESE of Tosya, Turkey",
@@ -123,16 +93,6 @@
       "longitude": 30.8866,
       "depth_km": 137.205,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufi6"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 4.0,
-      "place": "BULGARİSTAN İlksel",
-      "time": "2026-12-03T13:43:39+00:00",
-      "latitude": 41.6583,
-      "longitude": 24.7755,
-      "depth_km": 5.0,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
       "source": "Kandilli",
@@ -142,16 +102,6 @@
       "latitude": 35.9388,
       "longitude": 35.8532,
       "depth_km": 17.0,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.8,
-      "place": "HARUN-ISKILIP (CORUM) İlksel",
-      "time": "2026-12-03T15:07:29+00:00",
-      "latitude": 40.8605,
-      "longitude": 34.4267,
-      "depth_km": 6.6,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -236,12 +186,22 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.3,
-      "place": "KURUSARAY-ISKILIP (CORUM) İlksel",
-      "time": "2026-12-03T16:17:51+00:00",
-      "latitude": 40.8458,
-      "longitude": 34.3697,
-      "depth_km": 4.9,
+      "magnitude": 3.2,
+      "place": "DENIZKOY-DIKILI (IZMIR) İlksel",
+      "time": "2026-12-09T07:39:50+00:00",
+      "latitude": 38.9375,
+      "longitude": 26.7585,
+      "depth_km": 6.6,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.2,
+      "place": "EGE DENIZI İlksel",
+      "time": "2026-12-09T01:49:39+00:00",
+      "latitude": 36.5665,
+      "longitude": 26.669,
+      "depth_km": 125.6,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -266,12 +226,22 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.2,
-      "place": "AKDENIZ İlksel",
-      "time": "2026-12-03T02:40:33+00:00",
-      "latitude": 34.7492,
-      "longitude": 33.9602,
-      "depth_km": 56.8,
+      "magnitude": 3.1,
+      "place": "YANTEPE-GOKSUN (KAHRAMANMARAS) İlksel",
+      "time": "2026-12-09T19:38:04+00:00",
+      "latitude": 38.0148,
+      "longitude": 36.5522,
+      "depth_km": 2.1,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.1,
+      "place": "KIZILDERE-BUHARKENT (AYDIN) REVIZE01 (2026.12.09 14:48:57",
+      "time": "2026-12-09T14:48:57+00:00",
+      "latitude": 37.9588,
+      "longitude": 28.8225,
+      "depth_km": 5.5,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
