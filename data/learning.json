@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T18:18:48.681003+00:00",
-  "count": 50,
+  "last_updated": "2026-12-10T20:02:31.669484+00:00",
+  "count": 59,
   "items": [
     {
       "source": "World Bank",
@@ -46,16 +46,16 @@
     },
     {
       "source": "World Bank",
-      "title": "Serbia - Action Plan for the Implementation of the National Disaster Risk Management Programme (2017-2020)",
-      "link": "http://documents.worldbank.org/curated/en/633241614687101508",
-      "type": "working paper",
+      "title": "Concept Environmental and Social Review Summary (ESRS) - Strengthening Risk Information for Disaster Resilience in Bhutan - P175081",
+      "link": "http://documents.worldbank.org/curated/en/571261613515395191",
+      "type": "report",
       "description": ""
     },
     {
       "source": "World Bank",
-      "title": "Concept Environmental and Social Review Summary (ESRS) - Strengthening Risk Information for Disaster Resilience in Bhutan - P175081",
-      "link": "http://documents.worldbank.org/curated/en/571261613515395191",
-      "type": "report",
+      "title": "Serbia - Action Plan for the Implementation of the National Disaster Risk Management Programme (2017-2020)",
+      "link": "http://documents.worldbank.org/curated/en/633241614687101508",
+      "type": "working paper",
       "description": ""
     },
     {
@@ -283,6 +283,69 @@
       "description": ""
     },
     {
+      "source": "GFDRR",
+      "title": "Checklist for your emergency backpack",
+      "link": "https://www.gfdrr.org/en/publication/checklist-your-emergency-backpack",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Monitoring Nature-Based Solutions for Climate Resilience: A Practical Guide to Indicators and Results Frameworks",
+      "link": "https://www.gfdrr.org/en/publication/monitoring-nature-based-solutions-climate-resilience-practical-guide-indicators-and",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Personal emergency card",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-card",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Personal emergency plan",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-plan",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Communication cards",
+      "link": "https://www.gfdrr.org/en/publication/communication-cards",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
+      "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for First Responders: Easy to Read",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders-easytoread",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for Persons with Disabilities",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Toolkit for persons with disabilities",
+      "link": "https://www.gfdrr.org/en/publication/toolkit-persons-disabilities",
+      "type": "report",
+      "description": ""
+    },
+    {
       "source": "UNDRR",
       "title": "Finance and capacity-building pathways for addressing non-economic losses (NELs)",
       "link": "https://www.undrr.org/publication/documents-and-publications/finance-and-capacity-building-pathways-addressing-non",
@@ -300,6 +363,13 @@
       "source": "UNDRR",
       "title": "Evidence base on non-economic losses (NELs)",
       "link": "https://www.undrr.org/publication/documents-and-publications/evidence-base-non-economic-losses-nels",
+      "type": "learning",
+      "description": ""
+    },
+    {
+      "source": "UNDRR",
+      "title": "Strengthening global supply chains against El Niño and extreme weather events",
+      "link": "https://www.undrr.org/publication/documents-and-publications/strengthening-global-supply-chains-against-el-nino-and",
       "type": "learning",
       "description": ""
     },
@@ -342,13 +412,6 @@
       "source": "UNDRR",
       "title": "Implementation of the Sendai Framework for Disaster Risk Reduction 2015-2030: Report of the Secretary-General (2026)",
       "link": "https://www.undrr.org/publication/un-resolutions-and-reports/implementation-sendai-framework-disaster-risk-reduction-0",
-      "type": "learning",
-      "description": ""
-    },
-    {
-      "source": "UNDRR",
-      "title": "Cities at the frontline: Highlights from the Resilience Initiative Africa Project",
-      "link": "https://www.undrr.org/publication/documents-and-publications/cities-frontline-highlights-resilience-initiative-africa",
       "type": "learning",
       "description": ""
     }

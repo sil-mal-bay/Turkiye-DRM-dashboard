@@ -1,32 +1,19 @@
 {
-  "last_updated": "2026-12-09T18:18:02.887578+00:00",
+  "last_updated": "2026-12-10T20:02:06.006730+00:00",
   "count": 7,
   "articles": [
     {
-      "source": "undrr",
-      "title": "The Americas and the Caribbean Regional Platform for Disaster Risk Reduction",
+      "source": "reliefweb",
+      "title": "Nepal Flash Floods: Three-Month Update",
       "original_title": null,
-      "description": "The next Regional Platform for Disaster Risk Reduction in the Americas and the Caribbean (RP27) will take place in March 2027 in Nassau, The Bahamas, hosted by the Government of The Bahamas.",
-      "published": "2026-12-07T15:53:31+00:00",
-      "link": "https://www.undrr.org/event/americas-and-caribbean-regional-platform-disaster-risk-reduction",
-      "score": 67.25,
+      "description": "<div class=\"tag country\">Country: Nepal</div>\n                                      <div class=\"tag source\">Source: International Medical Corps</div>\n                                          <p><img alt=\"alt\" src=\"https://reliefweb.int/sites/default/files/styles/thumbnail/public/previews/c2/90/c2901043-eeec-4ceb-bed0-4a72100d23bd.png\" /></p>\n                        <p>Please refer to the attached file.</p>\n                        <p>On August 26, 2026, a glacier-triggered flash flood and debris flow struck northern Nepal, causing widespread destruction across Dhading, Nuwakot and Rasuwa districts. The disaster damaged homes, roads, bridges, healthcare facilities, and water and sanitation infrastructure, leaving many communities isolated and without access to essential services.</p>\n<p>International Medical Corps mobilized quickly following the devastating floods in northern Nepal, working with local partners Action Nepal and Mountain Heart Nepal (MHN) to deliver urgently needed assistance across Dhading, Nuwakot and Rasuwa districts. Drawing on local expertise and established relationships, International Medical Corps is providing technical and operational support to deliver emergency relief, restore access to essential healthcare and address critical needs in isolated and underserved communities.</p>\n<p>Working with Action Nepal, International Medical Corps distributed critical hygiene and household supplies to 1,000 flood-affected households in November, reaching 5,799 people across Dhading and Nuwakot districts. Distributions included hygiene supplies, water treatment and storage materials, and essential household items to help families meet immediate needs following the disaster. Activities were coordinated with local authorities and the WASH Cluster to prioritize vulnerable households and address gaps in assistance.</p>\n<p>To help restore access to healthcare in flood-affected communities, and following government approval on November 19, International Medical Corps is supporting MHN in launching a three-month health response in Rasuwa. The initiative includes a primary healthcare clinic within an existing government health facility in Bhorle, complemented by six mobile medical outreach missions to reach remote communities where access to care remains limited. The 90-day response will also provide food, hygiene and winter relief supplies to 200 flood-affected households, and support improvements to local health and WASH facilities. Together, these activities are expected to reach 5,700 to 6,800 people through healthcare services, relief assistance and community health and hygiene promotion.</p>",
+      "published": "2026-12-10T19:34:19+00:00",
+      "link": "https://reliefweb.int/report/nepal/nepal-flash-floods-three-month-update",
+      "score": 87.75,
       "world_bank_related": false,
       "turkey_related": false,
-      "credibility_score": 90,
-      "recency_score": 55
-    },
-    {
-      "source": "undrr",
-      "title": "UNDRR and ADB support Kyrgyz Republic in resilience planning, inclusive early warning systems, and project pipeline development",
-      "original_title": null,
-      "description": "UNDRR and ADB trained Kyrgyz officials on early warning, disability-inclusive resilience, and project design. Using UNDRR scorecards and learning from Korean and Indian case studies, participants produced action plans for ADB-supported projects.",
-      "published": "2026-12-07T03:35:13+00:00",
-      "link": "https://www.undrr.org/news/undrr-and-adb-support-kyrgyz-republic-resilience-planning-inclusive-early-warning-systems-and",
-      "score": 67.25,
-      "world_bank_related": false,
-      "turkey_related": false,
-      "credibility_score": 90,
-      "recency_score": 55
+      "credibility_score": 65,
+      "recency_score": 100
     },
     {
       "source": "undrr",
@@ -40,6 +27,32 @@
       "turkey_related": true,
       "credibility_score": 90,
       "recency_score": 0
+    },
+    {
+      "source": "undrr",
+      "title": "The Americas and the Caribbean Regional Platform for Disaster Risk Reduction",
+      "original_title": null,
+      "description": "The next Regional Platform for Disaster Risk Reduction in the Americas and the Caribbean (RP27) will take place in March 2027 in Nassau, The Bahamas, hosted by the Government of The Bahamas.",
+      "published": "2026-12-07T15:53:31+00:00",
+      "link": "https://www.undrr.org/event/americas-and-caribbean-regional-platform-disaster-risk-reduction",
+      "score": 54.25,
+      "world_bank_related": false,
+      "turkey_related": false,
+      "credibility_score": 90,
+      "recency_score": 35
+    },
+    {
+      "source": "undrr",
+      "title": "UNDRR and ADB support Kyrgyz Republic in resilience planning, inclusive early warning systems, and project pipeline development",
+      "original_title": null,
+      "description": "UNDRR and ADB trained Kyrgyz officials on early warning, disability-inclusive resilience, and project design. Using UNDRR scorecards and learning from Korean and Indian case studies, participants produced action plans for ADB-supported projects.",
+      "published": "2026-12-07T03:35:13+00:00",
+      "link": "https://www.undrr.org/news/undrr-and-adb-support-kyrgyz-republic-resilience-planning-inclusive-early-warning-systems-and",
+      "score": 54.25,
+      "world_bank_related": false,
+      "turkey_related": false,
+      "credibility_score": 90,
+      "recency_score": 35
     },
     {
       "source": "undrr",
@@ -74,19 +87,6 @@
       "description": "Its mission is to strengthen community resilience and support public authorities in disaster preparedness and response by bringing together volunteers, radio amateurs and emergency professionals.",
       "published": "2026-11-27T09:01:23+00:00",
       "link": "https://www.undrr.org/organization/europa-radio-asociacion-emergencias-espana-era/iresc",
-      "score": 31.5,
-      "world_bank_related": false,
-      "turkey_related": false,
-      "credibility_score": 90,
-      "recency_score": 0
-    },
-    {
-      "source": "undrr",
-      "title": "Webinar Series: Artificial Intelligence in Disaster Management – Scope and Limitations: Theme 2",
-      "original_title": null,
-      "description": "The second theme of the webinar series will explore when and under what conditions decision-makers can trust AI outputs sufficiently to act on them in high-stakes DRR contexts.",
-      "published": "2026-11-26T10:04:37+00:00",
-      "link": "https://www.undrr.org/event/webinar-series-artificial-intelligence-disaster-management-scope-and-limitations-theme-2",
       "score": 31.5,
       "world_bank_related": false,
       "turkey_related": false,

@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-12-09T18:19:20.012149+00:00",
-  "count": 10,
+  "last_updated": "2026-12-10T20:02:43.053699+00:00",
+  "count": 19,
   "publications": [
+    {
+      "source": "GFDRR",
+      "title": "Checklist for your emergency backpack",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/checklist-your-emergency-backpack",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Monitoring Nature-Based Solutions for Climate Resilience: A Practical Guide to Indicators and Results Frameworks",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/monitoring-nature-based-solutions-climate-resilience-practical-guide-indicators-and",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Personal emergency card",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-card",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Personal emergency plan",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-plan",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Communication cards",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/communication-cards",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for First Responders: Easy to Read",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders-easytoread",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for Persons with Disabilities",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Toolkit for persons with disabilities",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/toolkit-persons-disabilities",
+      "type": "report"
+    },
     {
       "source": "UNDRR",
       "title": "Finance and capacity-building pathways for addressing non-economic losses (NELs)",
@@ -24,6 +96,14 @@
       "description": "This issue brief examines evidence on climate-related non-economic losses and recommends diverse, locally grounded assessment and monitoring to inform responses, focusing on health, culture, ecosystems, identity and mobility.",
       "date": "",
       "link": "https://www.undrr.org/publication/documents-and-publications/evidence-base-non-economic-losses-nels",
+      "type": "report"
+    },
+    {
+      "source": "UNDRR",
+      "title": "Strengthening global supply chains against El Niño and extreme weather events",
+      "description": "An analysis of El Niño's impacts on global supply chains, highlighting supplier, logistics, and trade-route vulnerabilities while providing tools to assess risks and improve resilience.",
+      "date": "",
+      "link": "https://www.undrr.org/publication/documents-and-publications/strengthening-global-supply-chains-against-el-nino-and",
       "type": "report"
     },
     {
@@ -72,14 +152,6 @@
       "description": "A/81/307",
       "date": "",
       "link": "https://www.undrr.org/publication/un-resolutions-and-reports/implementation-sendai-framework-disaster-risk-reduction-0",
-      "type": "report"
-    },
-    {
-      "source": "UNDRR",
-      "title": "Cities at the frontline: Highlights from the Resilience Initiative Africa Project",
-      "description": "This publication details notable highlights from the Resilience Initiative Africa Project, which was implemented by UNDRR's Regional Office for Africa between August 2023–March 2026.",
-      "date": "",
-      "link": "https://www.undrr.org/publication/documents-and-publications/cities-frontline-highlights-resilience-initiative-africa",
       "type": "report"
     }
   ]
