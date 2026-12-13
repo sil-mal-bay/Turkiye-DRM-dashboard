@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-12T20:00:16.646648+00:00",
+  "last_updated": "2026-12-13T19:26:23.474760+00:00",
   "count": 19,
   "publications": [
+    {
+      "source": "GFDRR",
+      "title": "Communication cards",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/communication-cards",
+      "type": "report"
+    },
     {
       "source": "GFDRR",
       "title": "Checklist for your emergency backpack",
@@ -36,14 +44,6 @@
     },
     {
       "source": "GFDRR",
-      "title": "Communication cards",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/communication-cards",
-      "type": "report"
-    },
-    {
-      "source": "GFDRR",
       "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
       "description": "",
       "date": "",
@@ -52,26 +52,26 @@
     },
     {
       "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for Persons with Disabilities: Easy to Read",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities-easytoread",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Toolkit for first responders",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/toolkit-first-responders",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
       "title": "Advisory Report: Guidelines for First Responders: Easy to Read",
       "description": "",
       "date": "",
       "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders-easytoread",
-      "type": "report"
-    },
-    {
-      "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for Persons with Disabilities",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
-      "type": "report"
-    },
-    {
-      "source": "GFDRR",
-      "title": "Toolkit for persons with disabilities",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/toolkit-persons-disabilities",
       "type": "report"
     },
     {

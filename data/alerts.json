@@ -1,18 +1,5 @@
 {
-  "last_updated": "2026-12-12T20:00:16.647527+00:00",
-  "count": 1,
-  "alerts": [
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.3 earthquake — YESILCELE-(BOLU) İlksel",
-      "magnitude": 4.3,
-      "time": "2026-12-11T08:01:57+00:00",
-      "location": "YESILCELE-(BOLU) İlksel",
-      "latitude": 40.8347,
-      "longitude": 31.6737,
-      "source": "Kandilli",
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    }
-  ]
+  "last_updated": "2026-12-13T19:26:23.475567+00:00",
+  "count": 0,
+  "alerts": []
 }
