@@ -1,27 +1,17 @@
 {
-  "last_updated": "2026-12-13T19:25:31.699798+00:00",
-  "count": 26,
+  "last_updated": "2026-12-14T21:26:45.083055+00:00",
+  "count": 25,
   "largest": {
-    "source": "USGS",
-    "magnitude": 4.4,
-    "place": "21 km WNW of Khowy, Iran",
-    "time": "2026-12-07T14:24:36.679000+00:00",
-    "latitude": 38.5892,
-    "longitude": 44.7077,
-    "depth_km": 10,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds"
+    "source": "Kandilli",
+    "magnitude": 4.3,
+    "place": "YESILCELE-(BOLU) İlksel",
+    "time": "2026-12-11T08:01:57+00:00",
+    "latitude": 40.8347,
+    "longitude": 31.6737,
+    "depth_km": 6.3,
+    "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
   },
   "significant_events": [
-    {
-      "source": "USGS",
-      "magnitude": 4.4,
-      "place": "21 km WNW of Khowy, Iran",
-      "time": "2026-12-07T14:24:36.679000+00:00",
-      "latitude": 38.5892,
-      "longitude": 44.7077,
-      "depth_km": 10,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds"
-    },
     {
       "source": "Kandilli",
       "magnitude": 4.3,
@@ -44,16 +34,6 @@
     }
   ],
   "events": [
-    {
-      "source": "USGS",
-      "magnitude": 4.4,
-      "place": "21 km WNW of Khowy, Iran",
-      "time": "2026-12-07T14:24:36.679000+00:00",
-      "latitude": 38.5892,
-      "longitude": 44.7077,
-      "depth_km": 10,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds"
-    },
     {
       "source": "Kandilli",
       "magnitude": 4.3,
@@ -236,12 +216,12 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.1,
-      "place": "KOYUNGOLU-OVACIK (TUNCELI) İlksel",
-      "time": "2026-12-08T09:16:54+00:00",
-      "latitude": 39.4077,
-      "longitude": 39.1082,
-      "depth_km": 1.7,
+      "magnitude": 3.0,
+      "place": "TURKIYE-ERMENISTAN SINIR BOLGESI İlksel",
+      "time": "2026-12-14T01:12:09+00:00",
+      "latitude": 40.2155,
+      "longitude": 44.6547,
+      "depth_km": 5.0,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
