@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T21:27:21.550641+00:00",
+  "last_updated": "2026-12-16T00:39:51.352671+00:00",
   "count": 59,
   "items": [
     {
@@ -284,20 +284,6 @@
     },
     {
       "source": "GFDRR",
-      "title": "Communication cards",
-      "link": "https://www.gfdrr.org/en/publication/communication-cards",
-      "type": "report",
-      "description": ""
-    },
-    {
-      "source": "GFDRR",
-      "title": "Checklist for your emergency backpack",
-      "link": "https://www.gfdrr.org/en/publication/checklist-your-emergency-backpack",
-      "type": "report",
-      "description": ""
-    },
-    {
-      "source": "GFDRR",
       "title": "Monitoring Nature-Based Solutions for Climate Resilience: A Practical Guide to Indicators and Results Frameworks",
       "link": "https://www.gfdrr.org/en/publication/monitoring-nature-based-solutions-climate-resilience-practical-guide-indicators-and",
       "type": "report",
@@ -319,6 +305,20 @@
     },
     {
       "source": "GFDRR",
+      "title": "Communication cards",
+      "link": "https://www.gfdrr.org/en/publication/communication-cards",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Checklist for your emergency backpack",
+      "link": "https://www.gfdrr.org/en/publication/checklist-your-emergency-backpack",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
       "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
       "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
       "type": "report",
@@ -326,22 +326,22 @@
     },
     {
       "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for Persons with Disabilities: Easy to Read",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities-easytoread",
+      "title": "Advisory Report: Guidelines for Persons with Disabilities",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
       "type": "report",
       "description": ""
     },
     {
       "source": "GFDRR",
-      "title": "Toolkit for first responders",
-      "link": "https://www.gfdrr.org/en/publication/toolkit-first-responders",
+      "title": "Toolkit for persons with disabilities",
+      "link": "https://www.gfdrr.org/en/publication/toolkit-persons-disabilities",
       "type": "report",
       "description": ""
     },
     {
       "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for First Responders: Easy to Read",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders-easytoread",
+      "title": "Advisory Report: Guidelines for First Responders",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders",
       "type": "report",
       "description": ""
     },
