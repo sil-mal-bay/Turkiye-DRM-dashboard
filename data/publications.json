@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T00:40:02.348729+00:00",
+  "last_updated": "2026-12-16T15:35:10.885205+00:00",
   "count": 19,
   "publications": [
     {
@@ -76,6 +76,22 @@
     },
     {
       "source": "UNDRR",
+      "title": "Resilient foundations: Accountability, finance and inclusive housing",
+      "description": "Accountability, Finance and Inclusive Housing, produced by the UNDRR European Scientific and Technological Advisory Group (E-STAG), argues that housing resilience must be treated as a continuous, shared system across a building's entire lifecycle.",
+      "date": "",
+      "link": "https://www.undrr.org/publication/documents-and-publications/resilient-foundations-accountability-finance-and-inclusive",
+      "type": "report"
+    },
+    {
+      "source": "UNDRR",
+      "title": "Artificial intelligence for disaster risk reduction: Repository",
+      "description": "This repository presents 20 AI systems for disaster risk reduction, showing use in forecasting, warnings and emergency decisions. It highlights data, institutional capacity, community engagement and ethical safeguards for effective deployment.",
+      "date": "",
+      "link": "https://www.undrr.org/publication/documents-and-publications/artificial-intelligence-disaster-risk-reduction-repository",
+      "type": "report"
+    },
+    {
+      "source": "UNDRR",
       "title": "Finance and capacity-building pathways for addressing non-economic losses (NELs)",
       "description": "This issue brief examines finance and capacity-building for responses to non-economic losses, emphasizing practical access support, predictable multi-year grants, community participation, and stronger monitoring.",
       "date": "",
@@ -136,22 +152,6 @@
       "description": "The Arab Call to Action outlines regional priorities to strengthen inclusive early warning systems, disaster preparedness, anticipatory action and cooperation across the Arab region.",
       "date": "",
       "link": "https://www.undrr.org/publication/documents-and-publications/statement-second-arab-regional-forum-early-warning-systems",
-      "type": "report"
-    },
-    {
-      "source": "UNDRR",
-      "title": "UNDRR ONEA & GETI Newsletter 51: Jul-Sep 2026",
-      "description": "In the third quarter of 2026, UNDRR ONEA & GETI achieved key global and regional milestones in disaster risk reduction and climate resilience, headlined by the 5th International Disaster Resilience Leaders Forum (IDRLF 2026) in Incheon.",
-      "date": "",
-      "link": "https://www.undrr.org/publication/documents-and-publications/undrr-onea-geti-newsletter-51-jul-sep-2026",
-      "type": "report"
-    },
-    {
-      "source": "UNDRR",
-      "title": "Implementation of the Sendai Framework for Disaster Risk Reduction 2015-2030: Report of the Secretary-General (2026)",
-      "description": "A/81/307",
-      "date": "",
-      "link": "https://www.undrr.org/publication/un-resolutions-and-reports/implementation-sendai-framework-disaster-risk-reduction-0",
       "type": "report"
     }
   ]

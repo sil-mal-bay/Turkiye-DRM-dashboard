@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T00:39:51.352671+00:00",
+  "last_updated": "2026-12-16T15:34:59.718514+00:00",
   "count": 59,
   "items": [
     {
@@ -347,6 +347,20 @@
     },
     {
       "source": "UNDRR",
+      "title": "Resilient foundations: Accountability, finance and inclusive housing",
+      "link": "https://www.undrr.org/publication/documents-and-publications/resilient-foundations-accountability-finance-and-inclusive",
+      "type": "learning",
+      "description": ""
+    },
+    {
+      "source": "UNDRR",
+      "title": "Artificial intelligence for disaster risk reduction: Repository",
+      "link": "https://www.undrr.org/publication/documents-and-publications/artificial-intelligence-disaster-risk-reduction-repository",
+      "type": "learning",
+      "description": ""
+    },
+    {
+      "source": "UNDRR",
       "title": "Finance and capacity-building pathways for addressing non-economic losses (NELs)",
       "link": "https://www.undrr.org/publication/documents-and-publications/finance-and-capacity-building-pathways-addressing-non",
       "type": "learning",
@@ -398,20 +412,6 @@
       "source": "UNDRR",
       "title": "Statement of the Second Arab Regional Forum for early warning systems and disaster preparedness: Arab call to action to strengthen early warning systems",
       "link": "https://www.undrr.org/publication/documents-and-publications/statement-second-arab-regional-forum-early-warning-systems",
-      "type": "learning",
-      "description": ""
-    },
-    {
-      "source": "UNDRR",
-      "title": "UNDRR ONEA & GETI Newsletter 51: Jul-Sep 2026",
-      "link": "https://www.undrr.org/publication/documents-and-publications/undrr-onea-geti-newsletter-51-jul-sep-2026",
-      "type": "learning",
-      "description": ""
-    },
-    {
-      "source": "UNDRR",
-      "title": "Implementation of the Sendai Framework for Disaster Risk Reduction 2015-2030: Report of the Secretary-General (2026)",
-      "link": "https://www.undrr.org/publication/un-resolutions-and-reports/implementation-sendai-framework-disaster-risk-reduction-0",
       "type": "learning",
       "description": ""
     }

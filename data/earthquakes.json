@@ -1,17 +1,37 @@
 {
-  "last_updated": "2026-12-16T00:39:14.976557+00:00",
-  "count": 22,
+  "last_updated": "2026-12-16T15:34:21.315820+00:00",
+  "count": 26,
   "largest": {
     "source": "Kandilli",
-    "magnitude": 4.3,
-    "place": "YESILCELE-(BOLU) İlksel",
-    "time": "2026-12-11T08:01:57+00:00",
-    "latitude": 40.8347,
-    "longitude": 31.6737,
-    "depth_km": 6.3,
+    "magnitude": 4.7,
+    "place": "ORMANICI-PUTURGE (MALATYA) İlksel",
+    "time": "2026-12-16T13:45:34+00:00",
+    "latitude": 38.2497,
+    "longitude": 38.7785,
+    "depth_km": 5.0,
     "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
   },
   "significant_events": [
+    {
+      "source": "Kandilli",
+      "magnitude": 4.7,
+      "place": "ORMANICI-PUTURGE (MALATYA) İlksel",
+      "time": "2026-12-16T13:45:34+00:00",
+      "latitude": 38.2497,
+      "longitude": 38.7785,
+      "depth_km": 5.0,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "USGS",
+      "magnitude": 4.5,
+      "place": "22 km NNE of Sincik, Turkey",
+      "time": "2026-12-16T10:45:38.117000+00:00",
+      "latitude": 38.2096,
+      "longitude": 38.7375,
+      "depth_km": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij"
+    },
     {
       "source": "Kandilli",
       "magnitude": 4.3,
@@ -25,17 +45,37 @@
     {
       "source": "Kandilli",
       "magnitude": 4.0,
-      "place": "GIRIT ADASI (AKDENIZ) İlksel",
-      "time": "2026-12-10T03:17:26+00:00",
-      "latitude": 35.5452,
-      "longitude": 23.833,
-      "depth_km": 7.2,
+      "place": "SINANDEDE-SINDIRGI (BALIKESIR) İlksel",
+      "time": "2026-12-16T17:36:38+00:00",
+      "latitude": 39.1763,
+      "longitude": 28.1765,
+      "depth_km": 9.0,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     }
   ],
   "events": [
     {
       "source": "Kandilli",
+      "magnitude": 4.7,
+      "place": "ORMANICI-PUTURGE (MALATYA) İlksel",
+      "time": "2026-12-16T13:45:34+00:00",
+      "latitude": 38.2497,
+      "longitude": 38.7785,
+      "depth_km": 5.0,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "USGS",
+      "magnitude": 4.5,
+      "place": "22 km NNE of Sincik, Turkey",
+      "time": "2026-12-16T10:45:38.117000+00:00",
+      "latitude": 38.2096,
+      "longitude": 38.7375,
+      "depth_km": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij"
+    },
+    {
+      "source": "Kandilli",
       "magnitude": 4.3,
       "place": "YESILCELE-(BOLU) İlksel",
       "time": "2026-12-11T08:01:57+00:00",
@@ -47,11 +87,21 @@
     {
       "source": "Kandilli",
       "magnitude": 4.0,
-      "place": "GIRIT ADASI (AKDENIZ) İlksel",
-      "time": "2026-12-10T03:17:26+00:00",
-      "latitude": 35.5452,
-      "longitude": 23.833,
-      "depth_km": 7.2,
+      "place": "SINANDEDE-SINDIRGI (BALIKESIR) İlksel",
+      "time": "2026-12-16T17:36:38+00:00",
+      "latitude": 39.1763,
+      "longitude": 28.1765,
+      "depth_km": 9.0,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.8,
+      "place": "KALEDIBI-ISKENDERUN (HATAY) İlksel",
+      "time": "2026-12-16T07:09:45+00:00",
+      "latitude": 36.6458,
+      "longitude": 36.3548,
+      "depth_km": 12.9,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -68,10 +118,30 @@
       "source": "Kandilli",
       "magnitude": 3.7,
       "place": "GIRIT ADASI (AKDENIZ) İlksel",
+      "time": "2026-12-16T12:49:41+00:00",
+      "latitude": 35.4597,
+      "longitude": 26.591,
+      "depth_km": 5.5,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.7,
+      "place": "GIRIT ADASI (AKDENIZ) İlksel",
       "time": "2026-12-15T18:26:48+00:00",
       "latitude": 35.5397,
       "longitude": 23.6303,
       "depth_km": 11.2,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.6,
+      "place": "GIRIT ADASI (AKDENIZ) İlksel",
+      "time": "2026-12-16T14:06:53+00:00",
+      "latitude": 35.4465,
+      "longitude": 26.5857,
+      "depth_km": 3.7,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -137,11 +207,31 @@
     {
       "source": "Kandilli",
       "magnitude": 3.2,
+      "place": "BOLUKKAYA-PUTURGE (MALATYA) İlksel",
+      "time": "2026-12-16T13:52:47+00:00",
+      "latitude": 38.3057,
+      "longitude": 38.7948,
+      "depth_km": 5.0,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.2,
       "place": "GIRIT ADASI ACIKLARI (AKDENIZ) İlksel",
       "time": "2026-12-13T09:28:26+00:00",
       "latitude": 35.0687,
       "longitude": 26.86,
       "depth_km": 12.9,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.1,
+      "place": "YUNANISTAN İlksel",
+      "time": "2026-12-16T13:56:41+00:00",
+      "latitude": 40.0522,
+      "longitude": 24.2457,
+      "depth_km": 28.9,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -166,12 +256,12 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.1,
+      "magnitude": 3.0,
       "place": "GIRIT ADASI (AKDENIZ) İlksel",
-      "time": "2026-12-10T02:24:40+00:00",
-      "latitude": 35.6083,
-      "longitude": 23.9077,
-      "depth_km": 5.6,
+      "time": "2026-12-16T12:45:47+00:00",
+      "latitude": 35.1605,
+      "longitude": 26.7977,
+      "depth_km": 11.7,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -222,36 +312,6 @@
       "latitude": 39.5568,
       "longitude": 38.6042,
       "depth_km": 6.8,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.0,
-      "place": "AKDENIZ İlksel",
-      "time": "2026-12-10T05:46:31+00:00",
-      "latitude": 35.5463,
-      "longitude": 29.7617,
-      "depth_km": 5.8,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.0,
-      "place": "KISAC-ORTA (CANKIRI) İlksel",
-      "time": "2026-12-10T03:12:58+00:00",
-      "latitude": 40.6668,
-      "longitude": 33.0337,
-      "depth_km": 2.4,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.0,
-      "place": "GIRIT ADASI (AKDENIZ) İlksel",
-      "time": "2026-12-10T03:02:39+00:00",
-      "latitude": 35.19,
-      "longitude": 23.6365,
-      "depth_km": 5.0,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     }
   ]

@@ -1,5 +1,42 @@
 {
-  "last_updated": "2026-12-16T00:40:02.349482+00:00",
-  "count": 0,
-  "alerts": []
+  "last_updated": "2026-12-16T15:35:10.885971+00:00",
+  "count": 3,
+  "alerts": [
+    {
+      "type": "earthquake",
+      "severity": "medium",
+      "title": "M4.5 earthquake — 22 km NNE of Sincik, Turkey",
+      "magnitude": 4.5,
+      "time": "2026-12-16T10:45:38.117000+00:00",
+      "location": "22 km NNE of Sincik, Turkey",
+      "latitude": 38.2096,
+      "longitude": 38.7375,
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij"
+    },
+    {
+      "type": "earthquake",
+      "severity": "medium",
+      "title": "M4.7 earthquake — ORMANICI-PUTURGE (MALATYA) İlksel",
+      "magnitude": 4.7,
+      "time": "2026-12-16T13:45:34+00:00",
+      "location": "ORMANICI-PUTURGE (MALATYA) İlksel",
+      "latitude": 38.2497,
+      "longitude": 38.7785,
+      "source": "Kandilli",
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "type": "earthquake",
+      "severity": "medium",
+      "title": "M4.0 earthquake — SINANDEDE-SINDIRGI (BALIKESIR) İlksel",
+      "magnitude": 4.0,
+      "time": "2026-12-16T17:36:38+00:00",
+      "location": "SINANDEDE-SINDIRGI (BALIKESIR) İlksel",
+      "latitude": 39.1763,
+      "longitude": 28.1765,
+      "source": "Kandilli",
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    }
+  ]
 }
