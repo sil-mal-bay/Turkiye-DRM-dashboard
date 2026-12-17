@@ -1,23 +1,7 @@
 {
-  "last_updated": "2026-12-16T15:35:10.885205+00:00",
+  "last_updated": "2026-12-17T11:12:21.662942+00:00",
   "count": 19,
   "publications": [
-    {
-      "source": "GFDRR",
-      "title": "Monitoring Nature-Based Solutions for Climate Resilience: A Practical Guide to Indicators and Results Frameworks",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/monitoring-nature-based-solutions-climate-resilience-practical-guide-indicators-and",
-      "type": "report"
-    },
-    {
-      "source": "GFDRR",
-      "title": "Personal emergency card",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/personal-emergency-card",
-      "type": "report"
-    },
     {
       "source": "GFDRR",
       "title": "Personal emergency plan",
@@ -44,18 +28,26 @@
     },
     {
       "source": "GFDRR",
-      "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
+      "title": "Monitoring Nature-Based Solutions for Climate Resilience: A Practical Guide to Indicators and Results Frameworks",
       "description": "",
       "date": "",
-      "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
+      "link": "https://www.gfdrr.org/en/publication/monitoring-nature-based-solutions-climate-resilience-practical-guide-indicators-and",
       "type": "report"
     },
     {
       "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for Persons with Disabilities",
+      "title": "Personal emergency card",
       "description": "",
       "date": "",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-card",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
       "type": "report"
     },
     {
@@ -72,6 +64,14 @@
       "description": "",
       "date": "",
       "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for Persons with Disabilities: Easy to Read",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities-easytoread",
       "type": "report"
     },
     {

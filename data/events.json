@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-16T15:34:58.417451+00:00",
-  "count": 12,
+  "last_updated": "2026-12-17T11:12:08.610599+00:00",
+  "count": 13,
   "events": [
+    {
+      "source": "UNDRR",
+      "title": "Launch webinar: The role of architects and planners in the management of climate change",
+      "date": "2027-01-13T00:00:00+00:00",
+      "link": "https://www.undrr.org/event/launch-webinar-role-architects-and-planners-management-climate-change",
+      "location": null,
+      "type": "webinar"
+    },
     {
       "source": "UNDRR",
       "title": "International Recovery Forum 2027: Preparing ahead of disasters to build back better - Lessons for the Final Years of the Sendai Framework",

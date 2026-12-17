@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T15:34:59.718514+00:00",
+  "last_updated": "2026-12-17T11:12:10.372919+00:00",
   "count": 59,
   "items": [
     {
@@ -32,13 +32,6 @@
     },
     {
       "source": "World Bank",
-      "title": "Serbia - National Disaster Risk Management : Scaling up resilient infrastructure project : Software Development of Disaster Risk Reduction Investment Planning (DRRIP)",
-      "link": "http://documents.worldbank.org/curated/en/398041614685934556",
-      "type": "working paper",
-      "description": ""
-    },
-    {
-      "source": "World Bank",
       "title": "Project Information Document (PID) - Strengthening Risk Information for Disaster Resilience in Bhutan - P175081",
       "link": "http://documents.worldbank.org/curated/en/230761613565752638",
       "type": "report",
@@ -46,8 +39,8 @@
     },
     {
       "source": "World Bank",
-      "title": "Serbia - Action Plan for the Implementation of the National Disaster Risk Management Programme (2017-2020)",
-      "link": "http://documents.worldbank.org/curated/en/633241614687101508",
+      "title": "Serbia - National Disaster Risk Management : Scaling up resilient infrastructure project : Software Development of Disaster Risk Reduction Investment Planning (DRRIP)",
+      "link": "http://documents.worldbank.org/curated/en/398041614685934556",
       "type": "working paper",
       "description": ""
     },
@@ -56,6 +49,13 @@
       "title": "Concept Environmental and Social Review Summary (ESRS) - Strengthening Risk Information for Disaster Resilience in Bhutan - P175081",
       "link": "http://documents.worldbank.org/curated/en/571261613515395191",
       "type": "report",
+      "description": ""
+    },
+    {
+      "source": "World Bank",
+      "title": "Serbia - Action Plan for the Implementation of the National Disaster Risk Management Programme (2017-2020)",
+      "link": "http://documents.worldbank.org/curated/en/633241614687101508",
+      "type": "working paper",
       "description": ""
     },
     {
@@ -284,20 +284,6 @@
     },
     {
       "source": "GFDRR",
-      "title": "Monitoring Nature-Based Solutions for Climate Resilience: A Practical Guide to Indicators and Results Frameworks",
-      "link": "https://www.gfdrr.org/en/publication/monitoring-nature-based-solutions-climate-resilience-practical-guide-indicators-and",
-      "type": "report",
-      "description": ""
-    },
-    {
-      "source": "GFDRR",
-      "title": "Personal emergency card",
-      "link": "https://www.gfdrr.org/en/publication/personal-emergency-card",
-      "type": "report",
-      "description": ""
-    },
-    {
-      "source": "GFDRR",
       "title": "Personal emergency plan",
       "link": "https://www.gfdrr.org/en/publication/personal-emergency-plan",
       "type": "report",
@@ -319,15 +305,22 @@
     },
     {
       "source": "GFDRR",
-      "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
-      "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
+      "title": "Monitoring Nature-Based Solutions for Climate Resilience: A Practical Guide to Indicators and Results Frameworks",
+      "link": "https://www.gfdrr.org/en/publication/monitoring-nature-based-solutions-climate-resilience-practical-guide-indicators-and",
       "type": "report",
       "description": ""
     },
     {
       "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for Persons with Disabilities",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
+      "title": "Personal emergency card",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-card",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
+      "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
       "type": "report",
       "description": ""
     },
@@ -342,6 +335,13 @@
       "source": "GFDRR",
       "title": "Advisory Report: Guidelines for First Responders",
       "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for Persons with Disabilities: Easy to Read",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities-easytoread",
       "type": "report",
       "description": ""
     },
