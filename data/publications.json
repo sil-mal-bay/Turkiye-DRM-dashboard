@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-18T10:45:26.095812+00:00",
+  "last_updated": "2026-12-19T10:15:56.410189+00:00",
   "count": 19,
   "publications": [
+    {
+      "source": "GFDRR",
+      "title": "Personal emergency plan",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-plan",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Communication cards",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/communication-cards",
+      "type": "report"
+    },
     {
       "source": "GFDRR",
       "title": "Checklist for your emergency backpack",
@@ -28,22 +44,6 @@
     },
     {
       "source": "GFDRR",
-      "title": "Personal emergency plan",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/personal-emergency-plan",
-      "type": "report"
-    },
-    {
-      "source": "GFDRR",
-      "title": "Communication cards",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/communication-cards",
-      "type": "report"
-    },
-    {
-      "source": "GFDRR",
       "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
       "description": "",
       "date": "",
@@ -52,26 +52,26 @@
     },
     {
       "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for First Responders: Easy to Read",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders-easytoread",
-      "type": "report"
-    },
-    {
-      "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for Persons with Disabilities",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
-      "type": "report"
-    },
-    {
-      "source": "GFDRR",
       "title": "Toolkit for persons with disabilities",
       "description": "",
       "date": "",
       "link": "https://www.gfdrr.org/en/publication/toolkit-persons-disabilities",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for First Responders",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for Persons with Disabilities: Easy to Read",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities-easytoread",
       "type": "report"
     },
     {
@@ -88,6 +88,14 @@
       "description": "This repository presents 20 AI systems for disaster risk reduction, showing use in forecasting, warnings and emergency decisions. It highlights data, institutional capacity, community engagement and ethical safeguards for effective deployment.",
       "date": "",
       "link": "https://www.undrr.org/publication/documents-and-publications/artificial-intelligence-disaster-risk-reduction-repository",
+      "type": "report"
+    },
+    {
+      "source": "UNDRR",
+      "title": "Toolkit for Implementing Gender, Diversity and Inclusion Observatories in Disaster Risk Reduction (DRR)",
+      "description": "This toolkit is intended particularly for civil society organizations, women’s organizations and community groups seeking to examine and strengthen meaningful participation and influence in disaster risk reduction decision-making.",
+      "date": "",
+      "link": "https://www.undrr.org/publication/documents-and-publications/toolkit-implementing-gender-diversity-and-inclusion",
       "type": "report"
     },
     {
@@ -144,14 +152,6 @@
       "description": "The theme of World Tsunami Awareness Day 2026, on 5 November, is “Be Tsunami Ready: Resilience Starts With You”. It builds on WTAD 2025’s emphasis on investment in preparedness by focusing on individual and community action.",
       "date": "",
       "link": "https://www.undrr.org/publication/documents-and-publications/concept-note-world-tsunami-awareness-day-2026",
-      "type": "report"
-    },
-    {
-      "source": "UNDRR",
-      "title": "Statement of the Second Arab Regional Forum for early warning systems and disaster preparedness: Arab call to action to strengthen early warning systems",
-      "description": "The Arab Call to Action outlines regional priorities to strengthen inclusive early warning systems, disaster preparedness, anticipatory action and cooperation across the Arab region.",
-      "date": "",
-      "link": "https://www.undrr.org/publication/documents-and-publications/statement-second-arab-regional-forum-early-warning-systems",
       "type": "report"
     }
   ]
