@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T10:15:44.829538+00:00",
+  "last_updated": "2026-12-20T10:21:10.959247+00:00",
   "count": 59,
   "items": [
     {
@@ -32,16 +32,16 @@
     },
     {
       "source": "World Bank",
-      "title": "Serbia - National Disaster Risk Management : Scaling up resilient infrastructure project : Software Development of Disaster Risk Reduction Investment Planning (DRRIP)",
-      "link": "http://documents.worldbank.org/curated/en/398041614685934556",
-      "type": "working paper",
+      "title": "Project Information Document (PID) - Strengthening Risk Information for Disaster Resilience in Bhutan - P175081",
+      "link": "http://documents.worldbank.org/curated/en/230761613565752638",
+      "type": "report",
       "description": ""
     },
     {
       "source": "World Bank",
-      "title": "Project Information Document (PID) - Strengthening Risk Information for Disaster Resilience in Bhutan - P175081",
-      "link": "http://documents.worldbank.org/curated/en/230761613565752638",
-      "type": "report",
+      "title": "Serbia - National Disaster Risk Management : Scaling up resilient infrastructure project : Software Development of Disaster Risk Reduction Investment Planning (DRRIP)",
+      "link": "http://documents.worldbank.org/curated/en/398041614685934556",
+      "type": "working paper",
       "description": ""
     },
     {
@@ -284,20 +284,6 @@
     },
     {
       "source": "GFDRR",
-      "title": "Personal emergency plan",
-      "link": "https://www.gfdrr.org/en/publication/personal-emergency-plan",
-      "type": "report",
-      "description": ""
-    },
-    {
-      "source": "GFDRR",
-      "title": "Communication cards",
-      "link": "https://www.gfdrr.org/en/publication/communication-cards",
-      "type": "report",
-      "description": ""
-    },
-    {
-      "source": "GFDRR",
       "title": "Checklist for your emergency backpack",
       "link": "https://www.gfdrr.org/en/publication/checklist-your-emergency-backpack",
       "type": "report",
@@ -319,6 +305,20 @@
     },
     {
       "source": "GFDRR",
+      "title": "Personal emergency plan",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-plan",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Communication cards",
+      "link": "https://www.gfdrr.org/en/publication/communication-cards",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
       "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
       "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
       "type": "report",
@@ -326,22 +326,22 @@
     },
     {
       "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for First Responders: Easy to Read",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders-easytoread",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
+      "title": "Advisory Report: Guidelines for Persons with Disabilities",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
+      "type": "report",
+      "description": ""
+    },
+    {
+      "source": "GFDRR",
       "title": "Toolkit for persons with disabilities",
       "link": "https://www.gfdrr.org/en/publication/toolkit-persons-disabilities",
-      "type": "report",
-      "description": ""
-    },
-    {
-      "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for First Responders",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders",
-      "type": "report",
-      "description": ""
-    },
-    {
-      "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for Persons with Disabilities: Easy to Read",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities-easytoread",
       "type": "report",
       "description": ""
     },

@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-19T10:15:56.411000+00:00",
-  "count": 3,
+  "last_updated": "2026-12-20T10:21:21.697311+00:00",
+  "count": 7,
   "alerts": [
+    {
+      "type": "earthquake",
+      "severity": "high",
+      "title": "M5.8 earthquake — 34 km ESE of Erciş, Turkey",
+      "magnitude": 5.8,
+      "time": "2026-12-19T21:36:22.332000+00:00",
+      "location": "34 km ESE of Erciş, Turkey",
+      "latitude": 38.91,
+      "longitude": 43.7259,
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
+    },
+    {
+      "type": "earthquake",
+      "severity": "high",
+      "title": "M5.6 earthquake — KOSK KOYU-MURADIYE (VAN) REVIZE01 (2026.12.20 00:36:20",
+      "magnitude": 5.6,
+      "time": "2026-12-20T00:36:20+00:00",
+      "location": "KOSK KOYU-MURADIYE (VAN) REVIZE01 (2026.12.20 00:36:20",
+      "latitude": 38.9155,
+      "longitude": 43.7252,
+      "source": "Kandilli",
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
     {
       "type": "earthquake",
       "severity": "medium",
@@ -35,6 +59,30 @@
       "location": "EGE DENIZI İlksel",
       "latitude": 36.327,
       "longitude": 26.6002,
+      "source": "Kandilli",
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "type": "earthquake",
+      "severity": "medium",
+      "title": "M4.2 earthquake — 18 km WNW of Kalkan, Turkey",
+      "magnitude": 4.2,
+      "time": "2026-12-19T20:43:15.855000+00:00",
+      "location": "18 km WNW of Kalkan, Turkey",
+      "latitude": 36.3339,
+      "longitude": 29.2311,
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bh"
+    },
+    {
+      "type": "earthquake",
+      "severity": "medium",
+      "title": "M4.1 earthquake — UZUNYURT-FETHIYE (MUGLA) İlksel",
+      "magnitude": 4.1,
+      "time": "2026-12-19T23:43:14+00:00",
+      "location": "UZUNYURT-FETHIYE (MUGLA) İlksel",
+      "latitude": 36.4528,
+      "longitude": 29.0742,
       "source": "Kandilli",
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     }
