@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T11:59:47.954440+00:00",
-  "count": 4,
+  "last_updated": "2026-12-23T11:46:02.443370+00:00",
+  "count": 3,
   "alerts": [
     {
       "type": "earthquake",
@@ -29,24 +29,12 @@
     {
       "type": "earthquake",
       "severity": "medium",
-      "title": "M4.3 earthquake — 15 km NW of Doğanşehir, Turkey",
-      "magnitude": 4.3,
-      "time": "2026-12-20T13:06:49.426000+00:00",
-      "location": "15 km NW of Doğanşehir, Turkey",
-      "latitude": 38.1921,
-      "longitude": 37.7608,
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f5"
-    },
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.3 earthquake — POLAT-DOGANSEHIR (MALATYA) İlksel",
-      "magnitude": 4.3,
-      "time": "2026-12-20T16:06:46+00:00",
-      "location": "POLAT-DOGANSEHIR (MALATYA) İlksel",
-      "latitude": 38.1813,
-      "longitude": 37.8218,
+      "title": "M4.0 earthquake — MIDILLI ADASI (EGE DENIZI) İlksel",
+      "magnitude": 4.0,
+      "time": "2026-12-23T06:49:55+00:00",
+      "location": "MIDILLI ADASI (EGE DENIZI) İlksel",
+      "latitude": 39.0477,
+      "longitude": 26.507,
       "source": "Kandilli",
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     }

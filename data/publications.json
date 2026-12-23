@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T11:59:47.953487+00:00",
+  "last_updated": "2026-12-23T11:46:02.442588+00:00",
   "count": 19,
   "publications": [
     {
@@ -76,6 +76,14 @@
     },
     {
       "source": "UNDRR",
+      "title": "UNDRR ONEA & GETI Newsletter 52: Oct-Dec 2026",
+      "description": "In the last quarter of 2026, UNDRR ONEA & GETI strengthened global, national, and local DRR through partner-driven trainings on financing, early-warning initiatives, emerging-technology, infrastructure dialogues and outreach engagements.",
+      "date": "",
+      "link": "https://www.undrr.org/publication/documents-and-publications/undrr-onea-geti-newsletter-52-oct-dec-2026",
+      "type": "report"
+    },
+    {
+      "source": "UNDRR",
       "title": "Resilient foundations: Accountability, finance and inclusive housing",
       "description": "Accountability, Finance and Inclusive Housing, produced by the UNDRR European Scientific and Technological Advisory Group (E-STAG), argues that housing resilience must be treated as a continuous, shared system across a building's entire lifecycle.",
       "date": "",
@@ -144,14 +152,6 @@
       "description": "This edition of the multi-hazard early warning systems (MHEWS) report provides a snapshot of the progress made in the global roll-out of MHEWS and the gaps that remain.",
       "date": "",
       "link": "https://www.undrr.org/publication/documents-and-publications/global-status-multi-hazard-early-warning-systems-2026",
-      "type": "report"
-    },
-    {
-      "source": "UNDRR",
-      "title": "Concept note: World Tsunami Awareness Day 2026",
-      "description": "The theme of World Tsunami Awareness Day 2026, on 5 November, is “Be Tsunami Ready: Resilience Starts With You”. It builds on WTAD 2025’s emphasis on investment in preparedness by focusing on individual and community action.",
-      "date": "",
-      "link": "https://www.undrr.org/publication/documents-and-publications/concept-note-world-tsunami-awareness-day-2026",
       "type": "report"
     }
   ]
