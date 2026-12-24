@@ -1,15 +1,7 @@
 {
-  "last_updated": "2026-12-23T11:46:02.442588+00:00",
+  "last_updated": "2026-12-24T11:52:23.650967+00:00",
   "count": 19,
   "publications": [
-    {
-      "source": "GFDRR",
-      "title": "Personal emergency plan",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/personal-emergency-plan",
-      "type": "report"
-    },
     {
       "source": "GFDRR",
       "title": "Communication cards",
@@ -44,6 +36,14 @@
     },
     {
       "source": "GFDRR",
+      "title": "Personal emergency plan",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/personal-emergency-plan",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
       "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
       "description": "",
       "date": "",
@@ -52,26 +52,26 @@
     },
     {
       "source": "GFDRR",
-      "title": "Toolkit for persons with disabilities",
+      "title": "Toolkit for first responders",
       "description": "",
       "date": "",
-      "link": "https://www.gfdrr.org/en/publication/toolkit-persons-disabilities",
+      "link": "https://www.gfdrr.org/en/publication/toolkit-first-responders",
       "type": "report"
     },
     {
       "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for First Responders",
+      "title": "Advisory Report: Guidelines for First Responders: Easy to Read",
       "description": "",
       "date": "",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-first-responders-easytoread",
       "type": "report"
     },
     {
       "source": "GFDRR",
-      "title": "Advisory Report: Guidelines for Persons with Disabilities: Easy to Read",
+      "title": "Advisory Report: Guidelines for Persons with Disabilities",
       "description": "",
       "date": "",
-      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities-easytoread",
+      "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
       "type": "report"
     },
     {

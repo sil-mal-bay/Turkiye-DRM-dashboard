@@ -1,31 +1,7 @@
 {
-  "last_updated": "2026-12-23T11:46:02.443370+00:00",
-  "count": 3,
+  "last_updated": "2026-12-24T11:52:23.651821+00:00",
+  "count": 1,
   "alerts": [
-    {
-      "type": "earthquake",
-      "severity": "high",
-      "title": "M5.3 earthquake — 32 km ESE of Erciş, Turkey",
-      "magnitude": 5.3,
-      "time": "2026-12-21T12:40:37.432000+00:00",
-      "location": "32 km ESE of Erciş, Turkey",
-      "latitude": 38.866,
-      "longitude": 43.6766,
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
-    },
-    {
-      "type": "earthquake",
-      "severity": "high",
-      "title": "M5.4 earthquake — BEYDAGI-MURADIYE (VAN) İlksel",
-      "magnitude": 5.4,
-      "time": "2026-12-21T15:40:34+00:00",
-      "location": "BEYDAGI-MURADIYE (VAN) İlksel",
-      "latitude": 38.9265,
-      "longitude": 43.7558,
-      "source": "Kandilli",
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
     {
       "type": "earthquake",
       "severity": "medium",
