@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T11:51:38.958265+00:00",
+  "last_updated": "2026-12-25T11:44:05.333624+00:00",
   "count": 27,
   "largest": {
     "source": "USGS",
@@ -256,16 +256,6 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.2,
-      "place": "TOPUZARPA-MURADIYE (VAN) İlksel",
-      "time": "2026-12-21T02:18:08+00:00",
-      "latitude": 38.9063,
-      "longitude": 43.7188,
-      "depth_km": 5.0,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
       "magnitude": 3.1,
       "place": "KOSK KOYU-MURADIYE (VAN) İlksel",
       "time": "2026-12-24T12:32:19+00:00",
@@ -302,6 +292,16 @@
       "latitude": 38.9115,
       "longitude": 43.7268,
       "depth_km": 2.0,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.0,
+      "place": "GIRIT ADASI ACIKLARI (AKDENIZ) İlksel",
+      "time": "2026-12-25T08:09:14+00:00",
+      "latitude": 34.5265,
+      "longitude": 25.6023,
+      "depth_km": 79.0,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {

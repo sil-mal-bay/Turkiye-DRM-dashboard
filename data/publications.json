@@ -1,15 +1,7 @@
 {
-  "last_updated": "2026-12-24T11:52:23.650967+00:00",
+  "last_updated": "2026-12-25T11:44:51.573212+00:00",
   "count": 19,
   "publications": [
-    {
-      "source": "GFDRR",
-      "title": "Communication cards",
-      "description": "",
-      "date": "",
-      "link": "https://www.gfdrr.org/en/publication/communication-cards",
-      "type": "report"
-    },
     {
       "source": "GFDRR",
       "title": "Checklist for your emergency backpack",
@@ -44,18 +36,18 @@
     },
     {
       "source": "GFDRR",
-      "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
+      "title": "Communication cards",
       "description": "",
       "date": "",
-      "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
+      "link": "https://www.gfdrr.org/en/publication/communication-cards",
       "type": "report"
     },
     {
       "source": "GFDRR",
-      "title": "Toolkit for first responders",
+      "title": "Dominican Republic: Disaster Risk Finance: Progress and Outlook",
       "description": "",
       "date": "",
-      "link": "https://www.gfdrr.org/en/publication/toolkit-first-responders",
+      "link": "https://www.gfdrr.org/en/publication/dominican-republic-disaster-risk-finance-progress-and-outlook",
       "type": "report"
     },
     {
@@ -72,6 +64,14 @@
       "description": "",
       "date": "",
       "link": "https://www.gfdrr.org/en/publication/guidelines-persons-with-disabilities",
+      "type": "report"
+    },
+    {
+      "source": "GFDRR",
+      "title": "Toolkit for persons with disabilities",
+      "description": "",
+      "date": "",
+      "link": "https://www.gfdrr.org/en/publication/toolkit-persons-disabilities",
       "type": "report"
     },
     {
