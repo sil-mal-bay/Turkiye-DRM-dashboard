@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T11:44:05.333624+00:00",
-  "count": 27,
+  "last_updated": "2026-12-26T11:13:21.518539+00:00",
+  "count": 20,
   "largest": {
     "source": "USGS",
     "magnitude": 5.8,
@@ -23,16 +23,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
     },
     {
-      "source": "Kandilli",
-      "magnitude": 5.4,
-      "place": "BEYDAGI-MURADIYE (VAN) İlksel",
-      "time": "2026-12-21T15:40:34+00:00",
-      "latitude": 38.9265,
-      "longitude": 43.7558,
-      "depth_km": 5.0,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
       "source": "USGS",
       "magnitude": 5.3,
       "place": "32 km ESE of Erciş, Turkey",
@@ -41,16 +31,6 @@
       "longitude": 43.6766,
       "depth_km": 10,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
-    },
-    {
-      "source": "USGS",
-      "magnitude": 4.6,
-      "place": "43 km SE of Astypálaia, Greece",
-      "time": "2026-12-19T08:30:45.439000+00:00",
-      "latitude": 36.2756,
-      "longitude": 26.6955,
-      "depth_km": 127.872,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f"
     },
     {
       "source": "USGS",
@@ -95,16 +75,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
     },
     {
-      "source": "Kandilli",
-      "magnitude": 5.4,
-      "place": "BEYDAGI-MURADIYE (VAN) İlksel",
-      "time": "2026-12-21T15:40:34+00:00",
-      "latitude": 38.9265,
-      "longitude": 43.7558,
-      "depth_km": 5.0,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
       "source": "USGS",
       "magnitude": 5.3,
       "place": "32 km ESE of Erciş, Turkey",
@@ -113,16 +83,6 @@
       "longitude": 43.6766,
       "depth_km": 10,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
-    },
-    {
-      "source": "USGS",
-      "magnitude": 4.6,
-      "place": "43 km SE of Astypálaia, Greece",
-      "time": "2026-12-19T08:30:45.439000+00:00",
-      "latitude": 36.2756,
-      "longitude": 26.6955,
-      "depth_km": 127.872,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f"
     },
     {
       "source": "USGS",
@@ -152,16 +112,6 @@
       "latitude": 39.0477,
       "longitude": 26.507,
       "depth_km": 12.3,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.9,
-      "place": "YAKINCAK-MURADIYE (VAN) İlksel",
-      "time": "2026-12-21T18:10:03+00:00",
-      "latitude": 38.9563,
-      "longitude": 43.7613,
-      "depth_km": 6.7,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -206,16 +156,6 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.3,
-      "place": "BALAKLI-MURADIYE (VAN) İlksel",
-      "time": "2026-12-21T15:25:28+00:00",
-      "latitude": 38.968,
-      "longitude": 43.7277,
-      "depth_km": 5.0,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
       "magnitude": 3.2,
       "place": "ACIKYOL-MURADIYE (VAN) İlksel",
       "time": "2026-12-24T04:55:39+00:00",
@@ -246,16 +186,6 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.2,
-      "place": "YUMAKLI-MURADIYE (VAN) İlksel",
-      "time": "2026-12-21T15:44:31+00:00",
-      "latitude": 38.9362,
-      "longitude": 43.796,
-      "depth_km": 9.7,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
       "magnitude": 3.1,
       "place": "KOSK KOYU-MURADIYE (VAN) İlksel",
       "time": "2026-12-24T12:32:19+00:00",
@@ -282,16 +212,6 @@
       "latitude": 38.9132,
       "longitude": 43.7093,
       "depth_km": 5.0,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.1,
-      "place": "KOSK KOYU-MURADIYE (VAN) İlksel",
-      "time": "2026-12-21T15:13:00+00:00",
-      "latitude": 38.9115,
-      "longitude": 43.7268,
-      "depth_km": 2.0,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -342,16 +262,6 @@
       "latitude": 35.1228,
       "longitude": 25.8448,
       "depth_km": 14.2,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.0,
-      "place": "GIRIT ADASI (AKDENIZ) İlksel",
-      "time": "2026-12-21T12:42:12+00:00",
-      "latitude": 35.1773,
-      "longitude": 25.8672,
-      "depth_km": 8.4,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     }
   ]
