@@ -1,27 +1,17 @@
 {
-  "last_updated": "2026-12-26T11:13:21.518539+00:00",
-  "count": 20,
+  "last_updated": "2026-12-27T11:22:33.680032+00:00",
+  "count": 15,
   "largest": {
     "source": "USGS",
-    "magnitude": 5.8,
-    "place": "34 km ESE of Erciş, Turkey",
-    "time": "2026-12-19T21:36:22.332000+00:00",
-    "latitude": 38.91,
-    "longitude": 43.7259,
+    "magnitude": 5.3,
+    "place": "32 km ESE of Erciş, Turkey",
+    "time": "2026-12-21T12:40:37.432000+00:00",
+    "latitude": 38.866,
+    "longitude": 43.6766,
     "depth_km": 10,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
   },
   "significant_events": [
-    {
-      "source": "USGS",
-      "magnitude": 5.8,
-      "place": "34 km ESE of Erciş, Turkey",
-      "time": "2026-12-19T21:36:22.332000+00:00",
-      "latitude": 38.91,
-      "longitude": 43.7259,
-      "depth_km": 10,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
-    },
     {
       "source": "USGS",
       "magnitude": 5.3,
@@ -41,16 +31,6 @@
       "longitude": 37.7608,
       "depth_km": 10,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f5"
-    },
-    {
-      "source": "USGS",
-      "magnitude": 4.2,
-      "place": "18 km WNW of Kalkan, Turkey",
-      "time": "2026-12-19T20:43:15.855000+00:00",
-      "latitude": 36.3339,
-      "longitude": 29.2311,
-      "depth_km": 42.7,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bh"
     },
     {
       "source": "Kandilli",
@@ -66,16 +46,6 @@
   "events": [
     {
       "source": "USGS",
-      "magnitude": 5.8,
-      "place": "34 km ESE of Erciş, Turkey",
-      "time": "2026-12-19T21:36:22.332000+00:00",
-      "latitude": 38.91,
-      "longitude": 43.7259,
-      "depth_km": 10,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
-    },
-    {
-      "source": "USGS",
       "magnitude": 5.3,
       "place": "32 km ESE of Erciş, Turkey",
       "time": "2026-12-21T12:40:37.432000+00:00",
@@ -93,16 +63,6 @@
       "longitude": 37.7608,
       "depth_km": 10,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f5"
-    },
-    {
-      "source": "USGS",
-      "magnitude": 4.2,
-      "place": "18 km WNW of Kalkan, Turkey",
-      "time": "2026-12-19T20:43:15.855000+00:00",
-      "latitude": 36.3339,
-      "longitude": 29.2311,
-      "depth_km": 42.7,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bh"
     },
     {
       "source": "Kandilli",
@@ -126,32 +86,32 @@
     },
     {
       "source": "Kandilli",
+      "magnitude": 3.5,
+      "place": "GIRIT ADASI (AKDENIZ) İlksel",
+      "time": "2026-12-27T10:00:09+00:00",
+      "latitude": 35.4953,
+      "longitude": 26.5752,
+      "depth_km": 4.5,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
+      "magnitude": 3.3,
+      "place": "KAYALI-KARAPINAR (KONYA) İlksel",
+      "time": "2026-12-27T12:12:05+00:00",
+      "latitude": 37.8912,
+      "longitude": 33.6388,
+      "depth_km": 12.6,
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "source": "Kandilli",
       "magnitude": 3.3,
       "place": "HISARONU-MARMARIS (MUGLA) İlksel",
       "time": "2026-12-23T22:40:38+00:00",
       "latitude": 36.8053,
       "longitude": 28.1342,
       "depth_km": 68.5,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.3,
-      "place": "YALINDUZ-MURADIYE (VAN) İlksel",
-      "time": "2026-12-22T11:58:17+00:00",
-      "latitude": 38.9493,
-      "longitude": 43.7343,
-      "depth_km": 8.1,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.3,
-      "place": "ACIKYOL-MURADIYE (VAN) İlksel",
-      "time": "2026-12-21T23:37:56+00:00",
-      "latitude": 38.9813,
-      "longitude": 43.7152,
-      "depth_km": 5.0,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -176,12 +136,12 @@
     },
     {
       "source": "Kandilli",
-      "magnitude": 3.2,
-      "place": "TOPUZARPA-MURADIYE (VAN) İlksel",
-      "time": "2026-12-22T16:17:51+00:00",
-      "latitude": 38.8882,
-      "longitude": 43.7038,
-      "depth_km": 8.5,
+      "magnitude": 3.1,
+      "place": "GIRIT ADASI (AKDENIZ) İlksel",
+      "time": "2026-12-27T08:16:28+00:00",
+      "latitude": 35.4423,
+      "longitude": 26.5978,
+      "depth_km": 7.8,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -202,16 +162,6 @@
       "latitude": 39.0458,
       "longitude": 26.5235,
       "depth_km": 9.6,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.1,
-      "place": "KOCASABAN-MURADIYE (VAN) İlksel",
-      "time": "2026-12-22T16:54:08+00:00",
-      "latitude": 38.9132,
-      "longitude": 43.7093,
-      "depth_km": 5.0,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     },
     {
@@ -242,26 +192,6 @@
       "latitude": 38.9635,
       "longitude": 43.7828,
       "depth_km": 13.5,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.0,
-      "place": "SARITAS-KOPRUKOY (ERZURUM) İlksel",
-      "time": "2026-12-21T22:19:25+00:00",
-      "latitude": 39.7928,
-      "longitude": 41.8703,
-      "depth_km": 5.0,
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "source": "Kandilli",
-      "magnitude": 3.0,
-      "place": "GIRIT ADASI (AKDENIZ) İlksel",
-      "time": "2026-12-21T21:32:32+00:00",
-      "latitude": 35.1228,
-      "longitude": 25.8448,
-      "depth_km": 14.2,
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     }
   ]
