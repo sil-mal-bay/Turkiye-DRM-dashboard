@@ -1,115 +1,7 @@
 {
-  "last_updated": "2026-12-29T12:58:33.188824+00:00",
-  "count": 11,
+  "last_updated": "2026-12-30T12:11:51.844472+00:00",
+  "count": 3,
   "alerts": [
-    {
-      "type": "earthquake",
-      "severity": "high",
-      "title": "M5.3 earthquake — 43 km NW of Fry, Greece",
-      "magnitude": 5.3,
-      "time": "2026-12-27T22:04:06.382000+00:00",
-      "location": "43 km NW of Fry, Greece",
-      "latitude": 35.644,
-      "longitude": 26.53,
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
-    },
-    {
-      "type": "earthquake",
-      "severity": "high",
-      "title": "M5.0 earthquake — GIRIT ADASI (AKDENIZ) İlksel",
-      "magnitude": 5.0,
-      "time": "2026-12-28T01:04:06+00:00",
-      "location": "GIRIT ADASI (AKDENIZ) İlksel",
-      "latitude": 35.4982,
-      "longitude": 26.5887,
-      "source": "Kandilli",
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "type": "earthquake",
-      "severity": "high",
-      "title": "M5 earthquake — 37 km WNW of Fry, Greece",
-      "magnitude": 5,
-      "time": "2026-12-28T10:27:14.919000+00:00",
-      "location": "37 km WNW of Fry, Greece",
-      "latitude": 35.572,
-      "longitude": 26.5551,
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv"
-    },
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.9 earthquake — 36 km WNW of Fry, Greece",
-      "magnitude": 4.9,
-      "time": "2026-12-27T21:06:45.110000+00:00",
-      "location": "36 km WNW of Fry, Greece",
-      "latitude": 35.5881,
-      "longitude": 26.5743,
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wi"
-    },
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.9 earthquake — 31 km WNW of Fry, Greece",
-      "magnitude": 4.9,
-      "time": "2026-12-27T22:30:36.739000+00:00",
-      "location": "31 km WNW of Fry, Greece",
-      "latitude": 35.527,
-      "longitude": 26.6068,
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww"
-    },
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.6 earthquake — GIRIT ADASI (AKDENIZ) İlksel",
-      "magnitude": 4.6,
-      "time": "2026-12-28T00:06:45+00:00",
-      "location": "GIRIT ADASI (AKDENIZ) İlksel",
-      "latitude": 35.4743,
-      "longitude": 26.5377,
-      "source": "Kandilli",
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.4 earthquake — GIRIT ADASI (AKDENIZ) İlksel",
-      "magnitude": 4.4,
-      "time": "2026-12-28T01:30:36+00:00",
-      "location": "GIRIT ADASI (AKDENIZ) İlksel",
-      "latitude": 35.435,
-      "longitude": 26.613,
-      "source": "Kandilli",
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.2 earthquake — GIRIT ADASI (AKDENIZ) İlksel",
-      "magnitude": 4.2,
-      "time": "2026-12-28T03:29:08+00:00",
-      "location": "GIRIT ADASI (AKDENIZ) İlksel",
-      "latitude": 35.4672,
-      "longitude": 26.5803,
-      "source": "Kandilli",
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.2 earthquake — BEYDAGI-MURADIYE (VAN) İlksel",
-      "magnitude": 4.2,
-      "time": "2026-12-28T08:54:46+00:00",
-      "location": "BEYDAGI-MURADIYE (VAN) İlksel",
-      "latitude": 38.9115,
-      "longitude": 43.7865,
-      "source": "Kandilli",
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    },
     {
       "type": "earthquake",
       "severity": "medium",
@@ -131,6 +23,18 @@
       "location": "GIRIT ADASI (AKDENIZ) REVIZE01 (2026.12.28 14:26:30",
       "latitude": 35.4685,
       "longitude": 26.5905,
+      "source": "Kandilli",
+      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
+    },
+    {
+      "type": "earthquake",
+      "severity": "medium",
+      "title": "M4.0 earthquake — GIRIT ADASI (AKDENIZ) İlksel",
+      "magnitude": 4.0,
+      "time": "2026-12-30T09:25:42+00:00",
+      "location": "GIRIT ADASI (AKDENIZ) İlksel",
+      "latitude": 35.4758,
+      "longitude": 26.5827,
       "source": "Kandilli",
       "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
     }
