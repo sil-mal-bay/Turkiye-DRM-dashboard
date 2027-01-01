@@ -1,7 +1,46 @@
 {
-  "last_updated": "2026-12-31T12:38:29.477567+00:00",
-  "count": 7,
+  "last_updated": "2027-01-01T13:05:43.830404+00:00",
+  "count": 9,
   "articles": [
+    {
+      "source": "undrr",
+      "title": "ECOWAS and European DRR agencies collaborate to strengthen West African resilience",
+      "original_title": null,
+      "description": "From 12 to 16 October 2026, a delegation from ECOWAS visited Bonn and Brussels for a number of technical exchanges, aimed to foster collaboration and strengthen the capacity of ECOWAS Member States for disaster preparedness and response.",
+      "published": "2026-12-31T13:48:32+00:00",
+      "link": "https://www.undrr.org/news/ecowas-and-european-drr-agencies-collaborate-strengthen-west-african-resilience",
+      "score": 90.0,
+      "world_bank_related": false,
+      "turkey_related": false,
+      "credibility_score": 90,
+      "recency_score": 90
+    },
+    {
+      "source": "undrr",
+      "title": "Burundi collaborates with Niger to strengthen national capacities",
+      "original_title": null,
+      "description": "Niger’s DGPC hosted a five-day study tour from 16 to 20 November 2026, which enabled a delegation from Burundi's Civil Protection agency to exchange practical experiences on early warning systems and situation room operations.",
+      "published": "2026-12-31T12:26:55+00:00",
+      "link": "https://www.undrr.org/news/burundi-collaborates-niger-strengthen-national-capacities",
+      "score": 80.25,
+      "world_bank_related": false,
+      "turkey_related": false,
+      "credibility_score": 90,
+      "recency_score": 75
+    },
+    {
+      "source": "undrr",
+      "title": "Kilifi County puts disaster risk at the center of its development planning",
+      "original_title": null,
+      "description": "Kilifi County is embracing a proactive and collaborative approach to development planning, one that recognizes disaster resilience as a fundamental pillar of sustainable development.",
+      "published": "2026-12-31T12:23:23+00:00",
+      "link": "https://www.undrr.org/news/kilifi-county-puts-disaster-risk-center-its-development-planning",
+      "score": 80.25,
+      "world_bank_related": false,
+      "turkey_related": false,
+      "credibility_score": 90,
+      "recency_score": 75
+    },
     {
       "source": "undrr",
       "title": "From Abu Dhabi to the world: advancing water security through disaster resilience",
@@ -9,11 +48,11 @@
       "description": "At the 2026 UN Water Conference, UNDRR highlighted how disaster prevention can strengthen water security. Discussions focused on early warnings, anticipatory action, and regional cooperation.",
       "published": "2026-12-28T11:31:19+00:00",
       "link": "https://www.undrr.org/news/abu-dhabi-world-advancing-water-security-through-disaster-resilience",
-      "score": 54.25,
+      "score": 41.25,
       "world_bank_related": false,
       "turkey_related": false,
       "credibility_score": 90,
-      "recency_score": 35
+      "recency_score": 15
     },
     {
       "source": "undrr",
@@ -22,11 +61,11 @@
       "description": "Arab States and UN partners explored ways to strengthen water security and reduce displacement. Discussions focused on early warning systems, anticipatory action, and climate finance.",
       "published": "2026-12-28T11:04:16+00:00",
       "link": "https://www.undrr.org/event/arab-cooperation-resilient-water-security-water-risk-and-displacement",
-      "score": 54.25,
+      "score": 41.25,
       "world_bank_related": false,
       "turkey_related": false,
       "credibility_score": 90,
-      "recency_score": 35
+      "recency_score": 15
     },
     {
       "source": "undrr",
@@ -74,19 +113,6 @@
       "description": "The course aims to develop the skills and knowledge needed to lead disaster resilience assessments, strengthen multi-stakeholder engagement and facilitate implementation of local action plans to build disaster resilience at the local level.",
       "published": "2026-12-21T09:36:39+00:00",
       "link": "https://www.undrr.org/resource/training-course/developing-local-disaster-risk-reduction-strategies-through-tools-making",
-      "score": 31.5,
-      "world_bank_related": false,
-      "turkey_related": false,
-      "credibility_score": 90,
-      "recency_score": 0
-    },
-    {
-      "source": "undrr",
-      "title": "Meet the 2026 WIN DRR Rising Star Award Finalists",
-      "original_title": null,
-      "description": "Meet the nine finalists for the 2026 Women’s International Network for Disaster Risk Reduction (WIN DRR) Rising Star Award who are bringing innovative ideas, expertise and leadership to disaster risk reduction across Asia and the Pacific.",
-      "published": "2026-12-18T04:09:27+00:00",
-      "link": "https://www.undrr.org/news/meet-2026-win-drr-rising-star-award-finalists",
       "score": 31.5,
       "world_bank_related": false,
       "turkey_related": false,
