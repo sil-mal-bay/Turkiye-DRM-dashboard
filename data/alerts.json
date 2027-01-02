@@ -1,18 +1,5 @@
 {
-  "last_updated": "2027-01-01T13:06:19.270976+00:00",
-  "count": 1,
-  "alerts": [
-    {
-      "type": "earthquake",
-      "severity": "medium",
-      "title": "M4.0 earthquake — GIRIT ADASI (AKDENIZ) İlksel",
-      "magnitude": 4.0,
-      "time": "2026-12-30T18:26:59+00:00",
-      "location": "GIRIT ADASI (AKDENIZ) İlksel",
-      "latitude": 35.1773,
-      "longitude": 23.8137,
-      "source": "Kandilli",
-      "url": "http://www.koeri.boun.edu.tr/scripts/lst0.asp"
-    }
-  ]
+  "last_updated": "2027-01-02T11:42:55.593389+00:00",
+  "count": 0,
+  "alerts": []
 }
